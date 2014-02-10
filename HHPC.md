@@ -1,4 +1,10 @@
-The Homewood High Performance Cluster (HHPC) is the main computing resource available to us.  There are two ways to use it: in _batch_ mode, where you submit jobs, perhaps many of them, to the _worker nodes_, and in _interactive_ mode, where you log directly in to a _dedicated node_ that is shared lab-wide.  It's best to do as much computation in _batch_ mode as possible, and only log in to a dedicated node for development or testing purposes.
+The Homewood High Performance Cluster (HHPC) has the main computing and storage resources available to us.
+
+There are two ways to use the HHPC's computing resources.
+* _batch_ mode: you submit jobs, perhaps many of them, to the _worker nodes_
+* _interactive_ mode: you log directly in to a _dedicated node_ that is shared lab-wide
+
+It's best to do as much computation in _batch_ mode as possible, and only log in to a dedicated node for development or testing purposes.
 
 See also: [HHPC wiki](https://www.hhpc.jhu.edu/wiki/index.php/Main_Page).
 
@@ -24,6 +30,17 @@ Anyone from the lab can log into these nodes at any time.  If you want to do som
 When working interactively on cluster nodes, it's always a good idea to use [`screen`].  If you're not already familiar with [`screen`], read up on it now.  `man screen` to learn more.
 
 Use [`top`] to monitor CPU usage on these nodes.  `man top` to learn more.
+
+### Storage
+
+The lab has two large partitions for temporary and semi-permanent storage.  You can access these partitions from any HHPC node (worker or dedicated):
+
+* `/scratch0/langmead-fs1`: 24 TB
+* `/scratch1/langmead-fs1`: 28 TB
+
+These partitions are not backed up.  If you generate an important set of results that would be inconvenient to lose, make sure you either (a) copy them to the other not-backed-up partition, for redundancy, or better yet (b) copy it to a partition that is backed up, like your home directory.
+
+Home directories are subject to a quota.  The quota should be 200 GB.
 
 ### Getting help
 
