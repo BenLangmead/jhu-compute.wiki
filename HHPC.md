@@ -11,7 +11,13 @@ The Langmead Lab owns a "share" of the cluster.  This gives us priority access t
 Besides the worker nodes, the Langmead Lab also owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
 
 * ???.  This is the analysis node.
+** Dell PowerEdge R420 (225-2987)
+** 2 x [Intel Xeon E5-2440](http://ark.intel.com/products/64612/intel-xeon-processor-e5-2440-15m-cache-2_40-ghz-7_20-gts-intel-qpi) 2.4 GHz, each with 6 cores
+** 48 GB RAM
 * [langmead-fs1](HHPC: langmead-fs1).  **This is the file server.  Please only use this in an emergency and only with Ben's permission.**  Please don't run any resource-intensive tasks on this.  This node is serving filesystems that are shared lab-wide, so using up its resources can harm I/O performance across the entire lab.
+** Dell PowerEdge R720xd (225-2110)
+** 4 x [Intel Xeon E5-2665](http://ark.intel.com/products/64597/intel-xeon-processor-e5-2665-20m-cache-2_40-ghz-8_00-gts-intel-qpi) 2.4 GHz, each with 8 cores
+** 128 GB RAM
 
 Anyone from the lab can log into these nodes at any time.  If you want to do something very resource-intensive, very long-running, or both, you'll have to coordinate amongst yourselves to ensure you're not inconveniencing others.
 
