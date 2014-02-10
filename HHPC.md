@@ -35,6 +35,14 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 > This simple little modification will help both you and I more 
 > efficiently serve you and your needs on the cluster(s).
 
+## Be responsible
+
+Here's a gallery of the sorts of things that go wrong if you (a) submit an excessive amount of jobs within a short time span, (b) run resource-intensive programs on the head node (), (c)
+
+From September 9, 2013:
+
+> At about 3:30pm today, a rouge script running on the login node submitted 60,000+ jobs to the cluster within a matter of moments.  This bogged down the scheduler while it tried to process those requests.  The user account in question has been disabled until the user contacts me to clarify the issue. I am in the process of deleting the jobs which may take quite some time.  While the scheduler processes those delete requests, you may notice slow responses from it and possibly periods of complete loss of connectivity to the scheduler through the qstat, showq and other such commands.
+
 [Homewood High Performance Cluster]: https://www.hhpc.jhu.edu/wiki/index.php/Main_Page
 [HHPC]: https://www.hhpc.jhu.edu/wiki/index.php/Main_Page
 [Cluster Information page]: https://hhpc.idies.jhu.edu/wiki/index.php/Cluster_Information
