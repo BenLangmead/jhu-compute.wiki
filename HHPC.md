@@ -60,7 +60,7 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 
 ### Be responsible
 
-Here's a gallery things you might accidentally do to inconvenience other HHPC users  Please be a good citizen.  Try not to use an excessive amount of resources, and don't run any work-intensive programs on the head node.
+Here's a gallery of things you might accidentally do to inconvenience other HHPC users.  Please be a good citizen.  Try not to use an excessive amount of resources, and don't run any work-intensive programs on the head node.
 
 From Jason Williams, December 13, 2012:
 
