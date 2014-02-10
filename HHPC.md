@@ -14,7 +14,7 @@ Langmead Lab owns a "share" of the cluster.  This gives us priority access to 8 
 
 ### Dedicated nodes
 
-Besides the worker nodes, the Langmead Lab also owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
+Besides the worker nodes, the lab also owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
 
 * ???.  This is the analysis node.
     * Dell PowerEdge R420 (225-2987)
@@ -25,7 +25,7 @@ Besides the worker nodes, the Langmead Lab also owns two dedicated nodes that ar
     * 4 x [Intel Xeon E5-2665](http://ark.intel.com/products/64597/intel-xeon-processor-e5-2665-20m-cache-2_40-ghz-8_00-gts-intel-qpi) 2.4 GHz, each with 8 cores
     * 128 GB RAM
 
-Anyone from the lab can log into these nodes at any time.  If you want to do something very resource-intensive, very long-running, or both, you'll have to coordinate amongst yourselves to ensure you're not inconveniencing others.
+Anyone from the lab can log into these nodes at any time.  If you want to do something very resource-intensive, very long-running, or both, you'll have to coordinate with other lab members to ensure you're not inconveniencing others.
 
 When working interactively on cluster nodes, it's always a good idea to use [`screen`].  If you're not already familiar with [`screen`], read up on it now.  `man screen` to learn more.
 
