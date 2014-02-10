@@ -3,11 +3,11 @@ The [Homewood High Performance Cluster] ([HHPC]) is the main computing resource 
 Besides the worker nodes, the Langmead Lab also owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
 
 * ???.  This is the analysis node.
-* [langmead-fs1](HHPC: langmead-fs1).  **This is the file server.  Please only use this in a pinch, and only with Ben's permission.**  Please don't run any resource-intensive tasks on this node.  Since this node is serving the lab-wide shared filesystems, using up its resources so can harm I/O performance across the entire lab.
+* [langmead-fs1](HHPC: langmead-fs1).  **This is the file server.  Please only use this in an emergency and only with Ben's permission.**  Please don't run any resource-intensive tasks on this.  This node is serving filesystems that are shared lab-wide, so using up its resources can harm I/O performance across the entire lab.
 
-There's currently no protocol in place to "schedule" access to these nodes.  If you want to do something very resource-intensive, very long-running, or both, you'll have to coordinate amongst yourself to make sure you're not inconveniencing others.
+There's currently no protocol in place to "schedule" access to these nodes.  If you want to do something very resource-intensive, very long-running, or both, you'll have to coordinate amongst yourselves to ensure you're not inconveniencing others.
 
-When working interactively on cluster nodes, it's always a good idea to learn all about the `screen` command.  `screen` is your friend.
+When working interactively on cluster nodes, it's always a good idea to use [`screen`](http://www.gnu.org/software/screen/).  If you're not already familiar with `screen`, take some time to familiarize yourself with it now.
 
 [Homewood High Performance Cluster]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
 [HHPC]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
