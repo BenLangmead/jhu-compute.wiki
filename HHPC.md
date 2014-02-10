@@ -39,7 +39,7 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 
 Here's a gallery of the sorts of things that inconvenience others using the HHPC cluster.  Please be a good citizen, try not to use an excessive amount of resources, and run any work-intensive programs on the head node.
 
-From Jason Williams, December 13, 2013:
+From Jason Williams, December 13, 2012:
 
 > I have had reports from the sys admins that run the email servers of large amounts of emails coming from the clusters.  After looking into it, it seems that people are submitting large numbers of single processor jobs (in the thousands) that all generate a single email when they either start, abort and/or finish.
 
