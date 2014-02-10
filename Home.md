@@ -5,7 +5,7 @@ Besides our personal computers, the Langmead Lab also has access to various inst
 
 If you are a Computer Science student, you have access to the departmental clusters:
 
-* [CS clusters](https://support.cs.jhu.edu/wiki/Category:Computers_Available_on_the_CS_Network) (ugrad and grad)
+* [CS clusters](CS clusters) (ugrad and grad)
 
 If you are also a Biostatistics student, then you also have access to:
 
