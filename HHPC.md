@@ -37,9 +37,21 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 
 ## Be responsible
 
-Here's a gallery of the sorts of things that go wrong if you (a) submit an excessive amount of jobs within a short time span, (b) run resource-intensive programs on the head node (), (c)
+Here's a gallery of the sorts of things that go wrong if you (a) submit an excessive amount of jobs within a short time span, (b) run resource-intensive programs on the head node (login.hhpc.jhu.edu).  Please use common sense and try not to be the reason for one of these emails :-).
 
-From September 9, 2013:
+From Jason Williams, December 13, 2013:
+
+> I have had reports from the sys admins that run the email servers of large amounts of emails coming from the clusters.  After looking into it, it seems that people are submitting large numbers of single processor jobs (in the thousands) that all generate a single email when they either start, abort and/or finish.
+
+> According to the sys. admins, this is bringing the email server down.  If you are going to submit large amounts of jobs to either cluster, please make sure that you set your mail options in your PBS job script to disable mails.  This is done by setting `#PBS -m n` Or passing `-m n` to the `qsub` command.
+
+From Jason Williams, June 4 2013:
+
+> Recently I have gotten reports from quite a few users that over the past 3 days, they have had issues with access to their home directories.  After quite a bit of digging yesterday, last night and this morning, I found out that people have been running rather large computing processes on the main login node (login.hhpc.jhu.edu)  It is unclear if these are processes that should be run on the cluster or not, but I would like to remind everyone that login.hhpc.jhu.edu is for logging in, compiling code and submitting jobs.  It is not intended to be used to run any compute processing or post-processing programs.  With the amount of users that use the system, this will cause massive disruptions in access to the cluster for everyone.
+
+> I issued a reboot this morning to clear out all of the processes that have been causing the problem.  Please note that anyone running  compute processing or post-processing programs on the main login node may be subject to having their account disabled without notice.  If you are unsure of a place to run your post-processing jobs, the best place to run them is on the compute nodes through scheduler or on an analysis node owned by your group.  If you are unsure if you group owns an analysis node, please contact me by emailing help@pha.jhu.edu and I will let you know.
+
+From Jason Williams, September 9, 2013:
 
 > At about 3:30pm today, a rouge script running on the login node submitted 60,000+ jobs to the cluster within a matter of moments.  This bogged down the scheduler while it tried to process those requests.  The user account in question has been disabled until the user contacts me to clarify the issue. I am in the process of deleting the jobs which may take quite some time.  While the scheduler processes those delete requests, you may notice slow responses from it and possibly periods of complete loss of connectivity to the scheduler through the qstat, showq and other such commands.
 
