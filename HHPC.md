@@ -13,9 +13,9 @@ Besides the worker nodes, the Langmead Lab also owns two dedicated nodes that ar
 
 Anyone from the lab can log into these nodes at any time.  If you want to do something very resource-intensive, very long-running, or both, you'll have to coordinate amongst yourselves to ensure you're not inconveniencing others.
 
-When working interactively on cluster nodes, it's always a good idea to use [`screen`].  If you're not already familiar with [`screen`], read up on it now.
+When working interactively on cluster nodes, it's always a good idea to use [`screen`].  If you're not already familiar with [`screen`], read up on it now.  `man screen` to learn more.
 
-Use [`top`] to monitor CPU usage on these nodes.
+Use [`top`] to monitor CPU usage on these nodes.  `man top` to learn more.
 
 ### Getting help
 
@@ -37,3 +37,4 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 [HHPC]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
 [Cluster Information page]: https://hhpc.idies.jhu.edu/wiki/index.php/Cluster_Information
 [`screen`]: http://www.gnu.org/software/screen/
+[`top`]: http://linux.about.com/od/commands/l/blcmdl1_top.htm
