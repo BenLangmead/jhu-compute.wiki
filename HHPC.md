@@ -19,6 +19,8 @@ Use [`top`] to monitor CPU usage on these nodes.
 
 ### Getting help
 
+Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help with HHPC:
+
 > it would be best to send all HHPC support 
 > requests and account creations through the help desk system used over 
 > here in Physics and Astronomy.  If you are emailing me regarding any 
@@ -30,15 +32,6 @@ Use [`top`] to monitor CPU usage on these nodes.
 > organize all the incoming requests and prioritize them accordingly.  
 > This simple little modification will help both you and I more 
 > efficiently serve you and your needs on the cluster(s).
-
-> -- 
-> Jason Williams
-> Systems Administrator
-> Homewood High Performance Clusters
-> Graphics Processing Lab Cluster
-> Johns Hopkins University
-> Email: jasonw@jhu.edu
-> Phone: 410-516-4084
 
 [Homewood High Performance Cluster]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
 [HHPC]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
