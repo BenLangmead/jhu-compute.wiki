@@ -1,14 +1,23 @@
-The [Homewood High Performance Cluster] ([HHPC]) is the main computing resource available to us.  The Langmead Lab owns a "share" of the cluster.  This gives us priority access to about 8 of its worker nodes, but we can also use a much larger fraction of the cluster, albeit with reduced priority.  Programs and scripts ("jobs") can be run on the worker nodes by submitting them via the batch scheduler.  [HHPC] uses [TORQUE](http://en.wikipedia.org/wiki/TORQUE_Resource_Manager)/[Maui](http://en.wikipedia.org/wiki/Maui_Cluster_Scheduler) for this purpose, but it works much like other batch schedulers you may be familiar with, such as Sun Grid Engine (SGE).  See the HHPC [Cluster Information page] for details on software installed on the workers and how to schedule jobs.
+The [Homewood High Performance Cluster] ([HHPC]) is the main computing resource available to us.
+
+### Worker nodes
+
+The Langmead Lab owns a "share" of the cluster.  This gives us priority access to about 8 of its worker nodes, but we can also use a much larger fraction of the cluster, albeit with reduced priority.  Programs and scripts ("jobs") can be run on the worker nodes by submitting them via the batch scheduler.  [HHPC] uses [TORQUE](http://en.wikipedia.org/wiki/TORQUE_Resource_Manager)/[Maui](http://en.wikipedia.org/wiki/Maui_Cluster_Scheduler) for this purpose, but it works much like other batch schedulers you may be familiar with, such as Sun Grid Engine (SGE).  See the HHPC [Cluster Information page] for details on software installed on the workers and how to schedule jobs.
+
+### Dedicated nodes
 
 Besides the worker nodes, the Langmead Lab also owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
 
 * ???.  This is the analysis node.
 * [langmead-fs1](HHPC: langmead-fs1).  **This is the file server.  Please only use this in an emergency and only with Ben's permission.**  Please don't run any resource-intensive tasks on this.  This node is serving filesystems that are shared lab-wide, so using up its resources can harm I/O performance across the entire lab.
 
-There's currently no protocol in place to "schedule" access to these nodes.  If you want to do something very resource-intensive, very long-running, or both, you'll have to coordinate amongst yourselves to ensure you're not inconveniencing others.
+Anyone from the lab can log into these nodes at any time.  If you want to do something very resource-intensive, very long-running, or both, you'll have to coordinate amongst yourselves to ensure you're not inconveniencing others.
 
-When working interactively on cluster nodes, it's always a good idea to use [`screen`](http://www.gnu.org/software/screen/).  If you're not already familiar with `screen`, take some time to familiarize yourself with it now.
+When working interactively on cluster nodes, it's always a good idea to use [`screen`].  If you're not already familiar with [`screen`], read up on it now.
+
+Use [`top`] to monitor CPU usage on these nodes.
 
 [Homewood High Performance Cluster]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
 [HHPC]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
 [Cluster Information page]: https://hhpc.idies.jhu.edu/wiki/index.php/Cluster_Information
+[`screen`]: http://www.gnu.org/software/screen/
