@@ -35,7 +35,7 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 > This simple little modification will help both you and I more 
 > efficiently serve you and your needs on the cluster(s).
 
-## Be responsible
+### Be responsible
 
 Here's a gallery of the sorts of things that inconvenience others using the HHPC cluster.  Please be a good citizen, try not to use an excessive amount of resources, and run any work-intensive programs on the head node.
 
