@@ -33,8 +33,8 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 > This simple little modification will help both you and I more 
 > efficiently serve you and your needs on the cluster(s).
 
-[Homewood High Performance Cluster]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
-[HHPC]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
+[Homewood High Performance Cluster]: https://www.hhpc.jhu.edu/wiki/index.php/Main_Page
+[HHPC]: https://www.hhpc.jhu.edu/wiki/index.php/Main_Page
 [Cluster Information page]: https://hhpc.idies.jhu.edu/wiki/index.php/Cluster_Information
 [`screen`]: http://www.gnu.org/software/screen/
 [`top`]: http://linux.about.com/od/commands/l/blcmdl1_top.htm
