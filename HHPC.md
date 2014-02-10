@@ -17,6 +17,29 @@ When working interactively on cluster nodes, it's always a good idea to use [`sc
 
 Use [`top`] to monitor CPU usage on these nodes.
 
+### Getting help
+
+> it would be best to send all HHPC support 
+> requests and account creations through the help desk system used over 
+> here in Physics and Astronomy.  If you are emailing me regarding any 
+> HHPC support requests or account creations or anything of that nature, 
+> please make sure you CC help@pha.jhu.edu and clearly indicate in your 
+> subject line that it is an HHPC related request. This will automatically 
+> create a tracking ticket for your request, allow the wonderful help desk 
+> folks over here to correctly route the request, and allow me to better 
+> organize all the incoming requests and prioritize them accordingly.  
+> This simple little modification will help both you and I more 
+> efficiently serve you and your needs on the cluster(s).
+
+> -- 
+> Jason Williams
+> Systems Administrator
+> Homewood High Performance Clusters
+> Graphics Processing Lab Cluster
+> Johns Hopkins University
+> Email: jasonw@jhu.edu
+> Phone: 410-516-4084
+
 [Homewood High Performance Cluster]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
 [HHPC]: https://hhpc.idies.jhu.edu/wiki/index.php/Main_Page
 [Cluster Information page]: https://hhpc.idies.jhu.edu/wiki/index.php/Cluster_Information
