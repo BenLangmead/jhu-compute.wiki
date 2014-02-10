@@ -1,4 +1,6 @@
-The [Homewood High Performance Cluster] (HHPC) is the main computing resource available to us.  There are two ways to use it: in _batch_ mode, where you submit jobs, perhaps many of them, to the _worker nodes_, and in _interactive_ mode, where you log directly in to a _dedicated node_ that is shared lab-wide.  It's best to do as much computation in _batch_ mode as possible, and only log in to a dedicated node for development or testing purposes.
+The Homewood High Performance Cluster (HHPC) is the main computing resource available to us.  There are two ways to use it: in _batch_ mode, where you submit jobs, perhaps many of them, to the _worker nodes_, and in _interactive_ mode, where you log directly in to a _dedicated node_ that is shared lab-wide.  It's best to do as much computation in _batch_ mode as possible, and only log in to a dedicated node for development or testing purposes.
+
+See also: [HHPC wiki](https://www.hhpc.jhu.edu/wiki/index.php/Main_Page).
 
 ### Worker nodes
 
