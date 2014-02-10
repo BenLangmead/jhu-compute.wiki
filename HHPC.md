@@ -37,7 +37,7 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 
 ## Be responsible
 
-Here's a gallery of the sorts of things that go wrong if you (a) submit an excessive amount of jobs within a short time span, (b) run resource-intensive programs on the head node (login.hhpc.jhu.edu).  Please use common sense and try not to be the reason for one of these emails :-).
+Here's a gallery of the sorts of things that inconvenience others using the HHPC cluster.  Please be a good citizen, try not to use an excessive amount of resources, and run any work-intensive programs on the head node.
 
 From Jason Williams, December 13, 2013:
 
