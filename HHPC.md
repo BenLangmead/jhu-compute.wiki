@@ -10,7 +10,7 @@ See also: [HHPC wiki](https://www.hhpc.jhu.edu/wiki/index.php/Main_Page).
 
 ### Worker nodes
 
-The Langmead Lab owns a "share" of the cluster.  This gives us priority access to 8 of its worker nodes.  We can also use a much larger fraction of the cluster if we need to, albeit with reduced priority.  Programs and scripts ("jobs") can be run on the worker nodes by submitting them via the batch scheduler.  [HHPC] uses [TORQUE](http://en.wikipedia.org/wiki/TORQUE_Resource_Manager)/[Maui](http://en.wikipedia.org/wiki/Maui_Cluster_Scheduler) for this purpose, but it works much like other batch schedulers you may be familiar with, such as Sun Grid Engine (SGE).  See the HHPC [Cluster Information page] for details on software installed on the workers and how to schedule jobs.
+Langmead Lab owns a "share" of the cluster.  This gives us priority access to 8 of its worker nodes.  We can also use a much larger fraction of the cluster if we need to, but with reduced priority.  Programs and scripts ("jobs") can be run on the worker nodes by submitting them via the batch scheduler.  HHPC uses [TORQUE](http://en.wikipedia.org/wiki/TORQUE_Resource_Manager)/[Maui](http://en.wikipedia.org/wiki/Maui_Cluster_Scheduler) for this purpose, but it works much like other batch schedulers you may be familiar with, such as Sun Grid Engine (SGE).  See the HHPC [Cluster Information page] for details on software installed on the workers and how to submit jobs.
 
 ### Dedicated nodes
 
