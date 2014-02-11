@@ -10,15 +10,15 @@ See also: [HHPC wiki](https://www.hhpc.jhu.edu/wiki/index.php/Main_Page).
 
 ### Worker nodes
 
-Langmead Lab owns a "share" of the cluster.  This gives us priority access to 8 of its worker nodes.  We can also use a much larger fraction of the cluster if we need to, but with reduced priority.  Programs and scripts ("jobs") can be run on the worker nodes by submitting them via the batch scheduler.  HHPC uses [TORQUE](http://en.wikipedia.org/wiki/TORQUE_Resource_Manager)/[Maui](http://en.wikipedia.org/wiki/Maui_Cluster_Scheduler) for this purpose, but it works much like other batch schedulers you may be familiar with, such as Sun Grid Engine (SGE).  See the HHPC [Cluster Information page] for details on software installed on the workers and how to submit jobs.
+Langmead Lab owns a "share" of the cluster's worker nodes.  This gives us priority access to 8 workers.  We can use a much larger fraction of the cluster if we need to, but with reduced priority.  Programs and scripts ("jobs") can be run on the worker nodes by submitting them via the batch scheduler.  HHPC uses [TORQUE](http://en.wikipedia.org/wiki/TORQUE_Resource_Manager)/[Maui](http://en.wikipedia.org/wiki/Maui_Cluster_Scheduler) for this purpose, but it works much like other batch schedulers you may be familiar with, such as Sun Grid Engine (SGE).  See the HHPC [Cluster Information page] for details on software installed on the workers and how to submit jobs.
 
 ### Dedicated nodes
 
-Besides the worker nodes, the lab also owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
+Besides the worker nodes, the lab owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
 
-* ???.  This is the analysis node.
+* [langmead-login].  This is the analysis node.
     * Dell PowerEdge R420 (225-2987)
-    * 2 x [Intel Xeon E5-2440](http://ark.intel.com/products/64612/intel-xeon-processor-e5-2440-15m-cache-2_40-ghz-7_20-gts-intel-qpi) 2.4 GHz, each with 6 cores
+    * 2 x [Intel Xeon E5-2440](http://ark.intel.com/products/64612/intel-xeon-processor-e5-2440-15m-cache-2_40-ghz-7_20-gts-intel-qpi) 2.4 GHz, each with 6 cores, x2 using [hyper-threading](http://en.wikipedia.org/wiki/Hyper-threading) for total of 24 effective cores
     * 48 GB RAM
 * [langmead-fs1](HHPC: langmead-fs1).  **This is the file server.  Please only use this in an emergency and only with Ben's permission.**  Please don't run any resource-intensive tasks on this.  This node is serving filesystems that are shared lab-wide, so using up its resources can harm I/O performance across the entire lab.
     * Dell PowerEdge R720xd (225-2110)
