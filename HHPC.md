@@ -16,7 +16,7 @@ Langmead Lab owns a "share" of the cluster's worker nodes.  This gives us priori
 
 Besides the worker nodes, the lab owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
 
-* [langmead-login].  This is the analysis node.
+* [langmead-login](HHPC: langmead-login)  This is the analysis node.
     * Dell PowerEdge R420 (225-2987)
     * 2 x [Intel Xeon E5-2440](http://ark.intel.com/products/64612/intel-xeon-processor-e5-2440-15m-cache-2_40-ghz-7_20-gts-intel-qpi) 2.4 GHz, each with 6 cores, x2 using [hyper-threading](http://en.wikipedia.org/wiki/Hyper-threading) for total of 24 effective cores
     * 48 GB RAM
@@ -58,7 +58,7 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 > This simple little modification will help both you and I more 
 > efficiently serve you and your needs on the cluster(s).
 
-### Be responsible
+### Be kind
 
 Here's a gallery of things you might accidentally do to inconvenience other HHPC users.  Please be a good citizen.  Try not to use an excessive amount of resources, and don't run any work-intensive programs on the head node.
 
