@@ -4,6 +4,7 @@ Please try to put software packages that others might also find useful in the sh
 
 Some tools installed there:
 * [Python](https://www.python.org/) ([Anaconda](http://continuum.io/downloads) distribution): `$SHARED_DIR/anaconda`
+* [PyPy](http://pypy.org/): `$SHARED_DIR/pypy-*`
 * [Oracle JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html): `$SHARED_DIR/jdk1.7.*`
 * [Oracle JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html): `$SHARED_DIR/jdk1.8.*`
 * [Scala](http://www.scala-lang.org/): `$SHARED_DIR/scala-*`
@@ -11,3 +12,4 @@ Some tools installed there:
 * [Bowtie](http://bowtie-bio.sourceforge.net/index.shtml): `$SHARED_DIR/bowtie-*`
 * [Bowtie 2](http://bowtie-bio.sourceforge.net/bowtie2): `$SHARED_DIR/bowtie2-*`
 * [SAMtools](http://samtools.sourceforge.net/): `$SHARED_DIR/samtools-*`
+* [TopHat](http://tophat.cbcb.umd.edu/): `$SHARED_DIR/tophat-*`
