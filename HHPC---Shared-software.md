@@ -7,4 +7,6 @@ Some tools installed there:
 * Oracle JDKs: `$SHARED_DIR/jdk*`
 * [Scala](http://www.scala-lang.org/): `$SHARED_DIR/scala-*`
 * [Spark](http://spark.apache.org/): `$SHARED_DIR/spark-*`
-
+* [Bowtie](http://bowtie-bio.sourceforge.net/index.shtml): `$SHARED_DIR/bowtie-*`
+* [Bowtie 2](http://bowtie-bio.sourceforge.net/bowtie2): `$SHARED_DIR/bowtie2-*`
+* [SAMtools](http://samtools.sourceforge.net/): `$SHARED_DIR/samtools-*`
