@@ -25,6 +25,17 @@ Usually, all transfers of sensitive information will be via the HHPC cluster.  I
 
 [Start here](https://langmead-lab.signin.aws.amazon.com/console) to log in to the AWS console as a member of the lab.
 
+### How to use AWS (the very short version)
+
+| If you want to ...                              | ...then use            |
+| ----------------------------------------------- |:----------------------:|
+| Launch Elastic Compute Cloud (EC2) Instance(s)  | [AWS Management Console](https://aws.amazon.com/console/)|
+| Monitor (EC2) Instance(s) already launched      | [AWS Management Console](https://aws.amazon.com/console/)|
+| Launch Elastic MapReduce (EMR) cluster(s)       | [AWS Management Console](https://aws.amazon.com/console/)|
+| Monitor (EMR) cluster(s) already launched       | [AWS Management Console](https://aws.amazon.com/console/)|
+| Browse S3 Buckets                               | [AWS Management Console](https://aws.amazon.com/console/) (or s3cmd, Cyberduck, s3fox, etc)|
+| Transfer files to/from S3                       | [AWS Management Console](https://aws.amazon.com/console/) (or s3cmd, Cyberduck, s3fox, etc)|
+
 ### Be careful
 
 Do not leave clusters running for (much) longer than necessary!  Leaving a big cluster running for a long time is a great way to accidentally spend thousands of the laboratory’s dollars.  Once your cluster is launched, you should constantly feel a creeping paranoia that you’re going to forget to terminate it.
