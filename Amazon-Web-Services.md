@@ -10,3 +10,25 @@ To set up such an account, see Ben.  Toegether, we'll:
 3. Transfer any relevant EC2 keypairs to you.
 
 Usually, all transfers of sensitive information will be via the HHPC cluster.  I.e. Ben will make a credential, transfer it to HHPC temporarily, then you will log into HHPC and copy it to your computer.  Ben will then delete all copies.
+
+### Other software you should install locally
+
+* [`s3cmd`], which allows you to interact with S3 via the command line
+* The [`elastic-mapreduce`] ruby script, which allows you to launch Elastic MapReduce clusters from the command line.  It’s used by Crossbow and Myrna.
+* [`boto`], a Python library for interacting with AWS
+
+[`s3cmd`]: http://s3tools.org/s3cmd
+[`elastic-mapreduce`]: http://aws.amazon.com/developertools/Elastic-MapReduce/2264
+[`boto`]: https://github.com/boto/boto
+
+### Lab login page
+
+[Start here](https://langmead-lab.signin.aws.amazon.com/console) to log in to the AWS console as a member of the lab.
+
+### Be careful
+
+Do not leave clusters running for (much) longer than necessary!  Leaving a big cluster running for a long time is a great way to accidentally spend thousands of the laboratory’s dollars.  Once your cluster is launched, you should constantly feel a creeping paranoia that you’re going to forget to terminate it.
+
+### Billing
+
+Anyone with an account can check on the lab's
