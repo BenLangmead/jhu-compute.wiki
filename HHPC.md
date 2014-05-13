@@ -31,6 +31,14 @@ When working interactively on cluster nodes, it's always a good idea to use [`sc
 
 Use [`top`] to monitor CPU usage on these nodes.  `man top` to learn more.
 
+### Storage
+
+See [HHPC-Storage].
+
+### Software
+
+See [HHPC---Shared-software].
+
 ### Getting help
 
 Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help with HHPC:
