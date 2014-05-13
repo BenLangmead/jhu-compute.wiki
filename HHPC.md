@@ -31,17 +31,6 @@ When working interactively on cluster nodes, it's always a good idea to use [`sc
 
 Use [`top`] to monitor CPU usage on these nodes.  `man top` to learn more.
 
-### Storage
-
-The lab has two large partitions for temporary and semi-permanent storage.  You can access these partitions from any HHPC node (worker or dedicated):
-
-* `/scratch0/langmead-fs1`: 24 TB
-* `/scratch1/langmead-fs1`: 28 TB
-
-These partitions are not backed up.  If you generate an important set of results that would be inconvenient to lose, make sure you either (a) copy them to the other not-backed-up partition, for redundancy, or better yet (b) copy it to a partition that is backed up, like your home directory.
-
-Home directories are subject to a quota.  The quota should be 200 GB.
-
 ### Getting help
 
 Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help with HHPC:
