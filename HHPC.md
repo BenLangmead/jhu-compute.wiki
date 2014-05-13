@@ -33,11 +33,11 @@ Use [`top`] to monitor CPU usage on these nodes.  `man top` to learn more.
 
 ### Storage
 
-See [[HHPC-Storage|HHPC Storage]].
+See [[HHPC Storage]].
 
 ### Software
 
-See [[HHPC---Shared-software|HHPC shared software]].
+See [[HHPC shared software]].
 
 ### Getting help
 
