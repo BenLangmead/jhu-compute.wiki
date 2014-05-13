@@ -42,4 +42,4 @@ Do not leave clusters running for (much) longer than necessary!  Leaving a big c
 
 ### Billing
 
-Anyone with an account can check on the lab's
+Anyone with an account can check on the lab's money situation on the [AWS billing page](https://console.aws.amazon.com/billing/home?#/credits).  Usually we are using "credits" from grants awarded by Amazon.  Once we use up the credits, then we have to start paying real money.  Please let Ben know immediately if you see anything surprising or alarming about the billing.
