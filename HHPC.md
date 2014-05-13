@@ -37,7 +37,7 @@ See [[HHPC Storage]].
 
 ### Software
 
-See [[HHPC shared software|HHPC---shared-software]].
+See [[HHPC shared software]].
 
 ### Getting help
 
