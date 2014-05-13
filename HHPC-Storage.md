@@ -23,6 +23,4 @@ The lab has two large partitions for temporary and semi-permanent storage.  You 
 * `/scratch0/langmead-fs1`: 24 TB
 * `/scratch1/langmead-fs1`: 28 TB
 
-**These partitions are not backed up**.  If you generate important results that would be hard to recreate if you lost them, make sure you either (a) copy them to the other not-backed-up partition, for redundancy, or better yet (b) copy it to a partition that is backed up, like your home directory.
-
-Home directories are subject to a quota.  The quota should be 200 GB.
+**These partitions are not backed up**.  If you generate important results that would be hard to recreate if you lost them, make sure you either (a) copy them to the other not-backed-up partition, for redundancy, or better yet (b) copy it to a partition that is backed up, like your home directory.  **You should assume that a scratch partition will completely fail every few years**, losing all data.  Don't rely on them!
