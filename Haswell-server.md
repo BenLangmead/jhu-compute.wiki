@@ -7,5 +7,10 @@ Intel sent us a server with a Haswell processor in it so that we could experimen
 
 A few intel software tools are already installed on the system:
 
-* Inspector
-* 
+* Inspector (`/opt/intel/inspector_xe`)
+* Advisor (`/opt/intel/advisor_xe`)
+* Composer (`/opt/intel/composer_xe_2013_sp1`)
+* VTune Amplifier (`/opt/intel/vtune_amplifier_xe`)
+* Parallel Studio (`/opt/intel/parallel_studio_xe_2013`)
+
+These tools were registered using Ben's Intel product registration ID, which is `langmea@cs.jhu.edu`.  [Ask me](mailto:langmea@cs.jhu.edu) for the password if you need it.
