@@ -13,4 +13,4 @@ A few intel software tools are already installed on the system:
 * VTune Amplifier (`/opt/intel/vtune_amplifier_xe`)
 * Parallel Studio (`/opt/intel/parallel_studio_xe_2013`)
 
-These tools were registered using Ben's Intel product registration ID, which is `langmea@cs.jhu.edu`.  These products are managed on Intel's [Download, Licensing & Registration Support site](https://software.intel.com/en-us/download-registration-licensing).  [Ask me](mailto:langmea@cs.jhu.edu) for the password if you need it.
+These tools were registered using Ben's Intel product registration ID, which is `langmea@cs.jhu.edu`.  These products are managed on Intel's [Download, Licensing & Registration Support site](https://software.intel.com/en-us/download-registration-licensing).  [Ask me](mailto:langmea@cs.jhu.edu) for the password if you need it.  Our serial number for the Intel tools is `D8LG-G28TS745`.
