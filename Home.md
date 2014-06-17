@@ -7,6 +7,10 @@ If you are a Computer Science student, you have access to the departmental clust
 
 * [CS clusters](CS clusters) (ugrad and grad)
 
+If you also work with Steven Salzberg's lab, then you might have access to the:
+
+* [Salzberg IGM machines](Salzberg IGM machines) (`igm*.pha.jhu.edu`)
+
 If you are also a Biostatistics student, then you also have access to:
 
 * Biostatistics cluster (enigma2)
