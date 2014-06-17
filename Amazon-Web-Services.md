@@ -13,7 +13,7 @@ Usually, all transfers of sensitive information will be via the HHPC cluster.  I
 
 ### Other software you should install locally
 
-* The [AWS CLI](http://aws.amazon.com/cli/) (e.g. using `conda install awscli` or `pip install awscli`), which is a complete suite of command-line tools for interacting with AWS.  It's generally preferable to the tools described below.
+* The [AWS CLI](http://aws.amazon.com/cli/) (install e.g. with `conda install awscli` or `pip install awscli`), which is a complete suite of command-line tools for interacting with AWS.  It's generally preferable to the tools described below.
 * [`s3cmd`], which allows you to interact with S3 via the command line
 * The [`elastic-mapreduce`] ruby script, which allows you to launch Elastic MapReduce clusters from the command line.  It’s used by Crossbow and Myrna.
 * [`boto`], a Python library for interacting with AWS
