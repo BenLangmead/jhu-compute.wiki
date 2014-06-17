@@ -4,7 +4,7 @@ Please try to put software packages that others might also find useful in the sh
 
 Some tools installed there:
 * [Python](https://www.python.org/) ([Anaconda](http://continuum.io/downloads) distribution): `$SHARED_DIR/anaconda`
-* [PyPy](http://pypy.org/): `$SHARED_DIR/pypy-*`
+* [PyPy](http://pypy.org/): `$SHARED_DIR/pypy-*` ([Portable PyPy](https://github.com/squeaky-pl/portable-pypy))
 * [Oracle JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html): `$SHARED_DIR/jdk1.7.*`
 * [Oracle JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html): `$SHARED_DIR/jdk1.8.*`
 * [Scala](http://www.scala-lang.org/): `$SHARED_DIR/scala-*`
