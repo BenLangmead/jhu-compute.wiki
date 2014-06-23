@@ -1,4 +1,4 @@
-There are a few, big, relevant datasets we would like to have available locally (on HHPC).  These datasets may be restricted to various degrees depending on whether the data is derived from humans and/or subject to [HIPAA](http://www.hhs.gov/ocr/privacy/hipaa/understanding/special/research/).
+There are a few, big, relevant datasets we would like to have available locally (on HHPC).  Note that our usage of these datasets may be restricted depending on whether the data is derived from humans and/or subject to [HIPAA](http://www.hhs.gov/ocr/privacy/hipaa/understanding/special/research/).
 
 Here are some of the datasets available and their locations:
 
@@ -8,4 +8,4 @@ The [GEUVADIS study](http://www.nature.com/nature/journal/v501/n7468/full/nature
 
 #### Depression Genes Network
 
-[This study]().  50 nt unpaired reads, TruSeq unstranded protocol.
+[This study](http://genome.cshlp.org/content/24/1/14.short).  50 nt unpaired reads, TruSeq unstranded protocol.
