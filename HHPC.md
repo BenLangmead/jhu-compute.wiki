@@ -12,9 +12,9 @@ See also: [HHPC wiki](https://www.hhpc.jhu.edu/wiki/index.php/Main_Page).
 
 Langmead Lab owns a "share" of the cluster's worker nodes.  This gives us priority access to 8 workers.  We can use a much larger fraction of the cluster if we need to, but with reduced priority.  Programs and scripts ("jobs") can be run on the worker nodes by submitting them via the batch scheduler.  HHPC uses [TORQUE](http://en.wikipedia.org/wiki/TORQUE_Resource_Manager)/[Maui](http://en.wikipedia.org/wiki/Maui_Cluster_Scheduler) for this purpose, but it works much like other batch schedulers you may be familiar with, such as Sun Grid Engine (SGE).  See the HHPC [Cluster Information page] for details on software installed on the workers and how to submit jobs.
 
-Based on communications with Jason Williams and Mark Robbins, it seems that batch jobs can live for a maximum of 4 days.
+Batch jobs cannot live for longer than 4 or 4.5 days or so.
 
-Jobs spanning many cores might wait in the queue for a very long time, and once they are running.  Jobs that are currently all or more of our "share" will block other jobs from being scheduled on the share, which increases waiting times for queued jobs.
+Jobs spanning many cores might wait in the queue for longer.  Jobs that are currently using all of our "share" (and possibly beyond) will block other jobs from being scheduled on the share, which increases the chance the later-scheduled jobs will wait, perhaps for a long time.
 
 ### Dedicated nodes
 
