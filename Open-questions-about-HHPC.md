@@ -1,2 +1,2 @@
 1. What is one "FairShare" on HHPC? Is it defined anywhere in the HHPC documentation?
-2. How is FairShare being managed? How does owning one FairShare impact how many jobs you can execute and how fast your jobs move up in the queue?
+2. How is FairShare being managed? How does owning one FairShare impact how many jobs you can execute and how fast your jobs move up in the queue? Everyone appears to [exceed his FairShare quota](https://www.hhpc.jhu.edu/fs_stats/graphme_pie2.php).
