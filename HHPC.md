@@ -14,11 +14,11 @@ Langmead Lab owns a "share" of the cluster's worker nodes.  This gives us priori
 
 Batch jobs cannot live for longer than 4 or 4.5 days or so.
 
-Jobs spanning many cores might wait in the queue for longer.  Jobs that are currently using all of our "share" (and possibly beyond) will block other jobs from being scheduled on the share, which increases the chance the later-scheduled jobs will wait, perhaps for a long time.
+Jobs spanning many cores might wait in the queue for longer.  Jobs that are currently using all of our "share" (and possibly beyond) will block other jobs from being scheduled on the share, which increases the chance the later-submitted jobs will wait, perhaps for a long time.
 
 ### Dedicated nodes
 
-Besides the worker nodes, the lab owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
+Besides the worker nodes, the lab owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (using MPI or running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
 
 * [langmead-login](HHPC: langmead-login)  This is the analysis node.
     * Dell PowerEdge R420 (225-2987)
@@ -60,6 +60,12 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 > efficiently serve you and your needs on the cluster(s).
 
 ### Be kind
+
+A few principles for how you can be a good citizen on HHPC.  Please **adhere to these** if at all possible.
+
+1. If you are submitting a job to the queue that spawns child processes, ensure you do not use more than your fair share of CPUs by binding each "root" process to a core with MPI. In brief, invoke `mpirun -machinefile $PBS_NODEFILE -n [argument of nodes= from PBS file] --bind-to-core --by-socket
+2. Clean up after yourself, even in the event your scripts don't run to completion. E.g. when writing to scratch disk in a Python script you can schedule a temporary directory for deletion in case of an aborted job arising from SIGINT/SIGTERM using `atexit.register.
+3 .Do not under any circumstances run any command besides those for job scheduling/monitoring on the head node.
 
 Here's a gallery of things you might accidentally do to inconvenience other HHPC users.  Please be a good citizen.  Try not to use an excessive amount of resources, and don't run any work-intensive programs on the head node.
 
