@@ -63,8 +63,8 @@ Here's Jason Williams (jasonw@jhu.edu) describing the best way to ask for help w
 
 A few principles for how you can be a good citizen on HHPC.  Please **adhere to these** if at all possible.
 
-1. If you are submitting a job to the queue that spawns child processes, ensure you do not use more than your fair share of CPUs by binding each "root" process to a core with MPI. In brief, invoke `mpirun -machinefile $PBS_NODEFILE -n [argument of nodes= from PBS file] --bind-to-core --by-socket`
-2. Clean up after yourself, even in the event your scripts don't run to completion. E.g. when writing to scratch disk in a Python script you can schedule a temporary directory for deletion in case of an aborted job arising from `SIGINT`/`SIGTERM` using `atexit.register`.
+1. If you are submitting a job to the queue that spawns child processes, ensure you do not use more than your fair share of CPUs by binding each "root" process to a core with MPI. In brief, invoke `mpirun -machinefile $PBS_NODEFILE -n [argument of nodes= from PBS file] --bind-to-core --by-socket`.
+2. Clean up after yourself, even in the event your scripts don't run to completion. E.g. when writing to scratch disk in a Python script you can schedule a temporary directory for deletion after normal program termination with `atexit.register` as well as in case of an aborted job arising from signals like `SIGTERM` using `signal.signal`. See [this recipe](http://code.activestate.com/recipes/577997-handle-exit-context-manager/) for comprehensively handling program termination in Python.
 3. Do not run any commands besides those for job scheduling/monitoring on the head node.
 
 Here's a gallery of things you might accidentally do to inconvenience other HHPC users.  Please be a good citizen.  Try not to use an excessive amount of resources, and don't run any work-intensive programs on the head node.
