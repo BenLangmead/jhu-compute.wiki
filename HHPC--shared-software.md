@@ -14,4 +14,4 @@ Some tools installed there:
 * [SAMtools](http://samtools.sourceforge.net/): `$SHARED_DIR/samtools-*`
 * [TopHat](http://tophat.cbcb.umd.edu/): `$SHARED_DIR/tophat-*`
 
-Note that because we're installing as non-root users and we're all in the same `langmead` group, it's not possible for other users to later write to the install directory.  This can be a problem e.g. if one user wants to install a Python package but the Python install was made by another user.
+Note that because we're installing as non-root users and we're all in the same `langmead` group, it's not possible for other users to later write to the install directory (unless we make them world read/writable).  This can be a problem e.g. if one user wants to install a Python package but the Python install was made by another user.
