@@ -1,4 +1,4 @@
-The cluster administrators aren't able to respond to requests to install new software, so that's pretty much up to us.
+We don't have root access and the cluster administrators aren't able to respond to requests to install new software, so it's pretty much up to us to install software, and we must do so as our non-root users.
 
 Please try to put software packages that others might also find useful in the shared software directory: `/scratch0/langmead-fs1/shared/`.  I have an environment variable `SHARED_DIR` that points there.
 
