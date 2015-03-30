@@ -16,6 +16,8 @@ Batch jobs cannot live for longer than 4 or 4.5 days or so.
 
 Jobs spanning many cores might wait in the queue for longer.  Jobs that are currently using all of our "share" (and possibly beyond) will block other jobs from being scheduled on the share, which increases the chance the later-submitted jobs will wait, perhaps for a long time.
 
+Jobs are limited to 4GB of memory. Even if you request more space than this, your job will terminate if it exceeds this threshold.
+
 ### Dedicated nodes
 
 Besides the worker nodes, the lab owns two dedicated nodes that aren't part of the worker pool.  If you need to do "interactive" work (experimental, on the command line) -- as opposed to "batch" work (using MPI or running the same long-running program or script repeatedly on one or more datasets) -- then you can log into one of these nodes:
