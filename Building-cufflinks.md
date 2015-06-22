@@ -6,4 +6,4 @@ Some instructions on how to build Cufflinks from source on HHPC.  I did all this
 4. `mkdir -p src/libbam/lib src/libbam/include/bam`
 5. `cp /scratch0/langmead-fs1/shared/samtools-1.2/*.a src/libbam/lib/`
 6. `cp /scratch0/langmead-fs1/shared/samtools-1.2/*.h src/libbam/include/bam/`
-7. `./configure --prefix=``pwd``/install-root`
+7. ``./configure --prefix=`pwd`/install-root``
