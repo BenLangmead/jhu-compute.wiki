@@ -5,3 +5,10 @@ The nature and purpose of MARCC:
 > MARCC functions are to generate, store, backup, analyze or visualize large datasets for members of the Hopkins and University of Maryland at College Park communities, and to provide the necessary infrastructure to transfer and share data at high bandwidths (100GB/s), storage and powerful computing processing resources.
 >  
 > The computing platform comprises approximately 19,000 cores and 96 GPU's for accelerated computing, with combined peak performance of over 900 Teraflops. A Lustre parallel file system provides over 2 Petabytes  of disk storage, and 56 Gb/s Infiniband connectivity is used for all parallel applications messaging and I/O. A second ZFS file system with approximate 14 Petabytes capacity is available for storing and processing big data. MARCC is a shared system and will be initially used by 5 schools within Hopkins and UMCP.
+
+MARCC is separate from HHPC and all other clusters currently at JHU.  It is not replacing any of them.
+
+### Trial allocation
+
+One can request a trial allocation here http://marcc.jhu.edu/request-access/marcc-allocation-request/.
+
