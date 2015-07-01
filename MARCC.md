@@ -24,3 +24,7 @@ One can request a trial allocation here http://marcc.jhu.edu/request-access/marc
 > Slots on PDU and power whips
 > Slot on rack
 > Warranty for 5 years
+
+### Moving data onto and off of MARCC
+
+James Taylor says basic `rsync` is really slow.
