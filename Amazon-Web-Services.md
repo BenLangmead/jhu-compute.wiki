@@ -1,3 +1,5 @@
+*These instructions are outdated.  There was a costly breach of the lab's AWS account in June 2015 and we need to reconsider security policies.  If you have a need for AWS please talk to Ben.*
+
 People in the lab are sometimes given Amazon Web Services account credentials (and EC2 credentials, and other related credentials) so that they can use AWS resources for research activities.
 
 ### Setup
