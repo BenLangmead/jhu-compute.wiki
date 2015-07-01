@@ -12,3 +12,15 @@ MARCC is separate from HHPC and all other clusters currently at JHU.  It is not 
 
 One can request a trial allocation here http://marcc.jhu.edu/request-access/marcc-allocation-request/.
 
+### Compute nodes
+
+> A standard compute node (C6320) consists of:
+
+> Two Intel Haswell E5-2680v3 12-core 2.5 GHz cpus, 128 GB RAM 
+> Single port Infiniband card and Infiniband cables
+> One port  (out of 18) on an Infiniband switch (SX6025F)
+> Access to the Infiniband director switch (SX6518) and IB cards
+> Two ports on 1 gbps management nodes (7048R) and cables
+> Slots on PDU and power whips
+> Slot on rack
+> Warranty for 5 years
