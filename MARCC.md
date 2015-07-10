@@ -25,6 +25,24 @@ One can request a trial allocation here http://marcc.jhu.edu/request-access/marc
 > Slot on rack
 > Warranty for 5 years
 
+### Login info
+
+Only works for Ben for the moment.
+
+> You can connect to MARCC at 
+> gateway2.marcc.jhu.edu
+
+> Your login should be your university ID @ university .edu
+> (where university id is your JHED ID or directory ID)
+> For example jhopkin1@jhu.edu or umarylan@umd.edu
+
+> Your password should be set from your account request.
+> If this is not correct passwords can be reset at
+> https://password.marcc.jhu.edu/
+
+> If you need any assistance please contact 
+> marcc-help@marcc.jhu.edu
+
 ### Moving data onto and off of MARCC
 
 James Taylor says basic `rsync` is really slow.
