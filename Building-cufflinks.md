@@ -1,4 +1,4 @@
-Some **incomplete** instructions on how to build Cufflinks from source on HHPC.  I tried this on `langmead-login`.  The instructions don't work because I never got the Eigen3 stuff to compile properly after cufflinks incorporated [this pull request](https://github.com/cole-trapnell-lab/cufflinks/commit/7bfe3f6528f61c7f813e1a06388ab2fa80b6034c):
+Some **incomplete** instructions on how to build Cufflinks from source on HHPC.  I tried this on `langmead-login`.  The instructions don't work because I never got the Eigen3 stuff to compile properly after cufflinks incorporated [this pull request](https://github.com/cole-trapnell-lab/cufflinks/commit/7bfe3f6528f61c7f813e1a06388ab2fa80b6034c).  Update: Cole seems to have reverted that change so maybe these work again now.
 
 1. `git clone git@github.com:cole-trapnell-lab/cufflinks.git` (or `git clone git@github.com:BenLangmead/cufflinks.git` for my fork)
 2. `cd cufflinks`
