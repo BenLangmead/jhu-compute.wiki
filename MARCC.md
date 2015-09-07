@@ -48,7 +48,9 @@ Only works for Ben for the moment.
 James Taylor says basic `rsync` is really slow.
 
 Data transfer nodes should be used:
+
 dtn4.marcc.jhu.edu
+
 dtn5.marcc.jhu.edu
 
 While individual rsync gets ~10 MegaBytes/s top speed, 
