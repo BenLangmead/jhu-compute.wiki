@@ -59,6 +59,9 @@ ex.:
 salloc -J interact -N 1-1 -n 1 --time=1:00:00 --mem=4g -p debug srun --pty bash
 
 to check your running/queued jobs:
+`squeue -l -u <userlogin>`
+ex:
+`squeue -l -u cwilks3@jhu.edu`
 
 ### Moving data onto and off of MARCC
 
