@@ -54,9 +54,13 @@ Only works for Ben for the moment.
 ### SLURM Commands
 
 Basic interactive mode:
-salloc -J interact -N min#nodes-max#nodes -n #cpus --time=DD-HH:MM:SS --mem=#g -p queuename srun --pty bash
+
+`salloc -J interact -N min#nodes-max#nodes -n #cpus --time=DD-HH:MM:SS --mem=#g -p queuename srun --pty bash`
+
 ex.:
-salloc -J interact -N 1-1 -n 1 --time=1:00:00 --mem=4g -p debug srun --pty bash
+
+`salloc -J interact -N 1-1 -n 1 --time=1:00:00 --mem=4g -p debug srun --pty bash`
+
 
 to check your running/queued jobs:
 
