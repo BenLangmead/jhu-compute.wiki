@@ -46,3 +46,17 @@ Only works for Ben for the moment.
 ### Moving data onto and off of MARCC
 
 James Taylor says basic `rsync` is really slow.
+
+Data transfer nodes should be used:
+dtn4.marcc.jhu.edu
+dtn5.marcc.jhu.edu
+
+While individual rsync gets ~10 MegaBytes/s top speed, 
+you can always manually split the file list up and
+start many parallel rsync jobs.  
+This worked for me to transfer part of the 
+geuvadis set from HHPC to MARCC.
+As well as from HHPC to JHPCE.
+
+Globus is available, but probably requires 
+it to be setup both at the source and destination.
