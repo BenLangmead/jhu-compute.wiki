@@ -80,12 +80,12 @@ James Taylor says basic `rsync` is really slow.
 
 Data transfer nodes should be used:
 
-dtn4.marcc.jhu.edu
+`dtn4.marcc.jhu.edu`
 
-dtn5.marcc.jhu.edu
+`dtn5.marcc.jhu.edu`
 
 Any files/filesets > a few 100 MBs should be
-copied to /scratch/groups/blangme2 rather than
+copied to `/scratch/groups/blangme2` rather than
 the home directory as the disk quota for home directories
 is quite low.
 
