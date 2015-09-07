@@ -25,6 +25,14 @@ One can request a trial allocation here http://marcc.jhu.edu/request-access/marc
 > Slot on rack
 > Warranty for 5 years
 
+You can SSH into any compute node, however,
+your SSH session and any child processes 
+will be killed in ~5-10 minutes.  This happens
+even if you are running a job on the node
+via SLURM and you SSH into it in addition.
+
+Screen/nohup/disown does not get around this.
+
 ### Login info
 
 Only works for Ben for the moment.
@@ -42,6 +50,15 @@ Only works for Ben for the moment.
 
 > If you need any assistance please contact 
 > marcc-help@marcc.jhu.edu
+
+### SLURM Commands
+
+Basic interactive mode:
+salloc -J interact -N min#nodes-max#nodes -n #cpus --time=DD-HH:MM:SS --mem=#g -p queuename srun --pty bash
+ex.:
+salloc -J interact -N 1-1 -n 1 --time=1:00:00 --mem=4g -p debug srun --pty bash
+
+to check your running/queued jobs:
 
 ### Moving data onto and off of MARCC
 
