@@ -84,6 +84,11 @@ dtn4.marcc.jhu.edu
 
 dtn5.marcc.jhu.edu
 
+Any files/filesets > a few 100 MBs should be
+copied to /scratch/groups/blangme2 rather than
+the home directory as the disk quota for home directories
+is quite low.
+
 While individual rsync gets ~10 MegaBytes/s top speed, 
 you can always manually split the file list up and
 start many parallel rsync jobs.  
