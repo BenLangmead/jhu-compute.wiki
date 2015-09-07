@@ -53,6 +53,10 @@ Only works for Ben for the moment.
 
 ### SLURM Commands
 
+SLURM <> SGE Command Mapping:
+
+http://slurm.schedmd.com/rosetta.pdf
+
 Basic interactive mode:
 
 `salloc -J interact -N min#nodes-max#nodes -n #cpus --time=DD-HH:MM:SS --mem=#g -p queuename srun --pty bash`
