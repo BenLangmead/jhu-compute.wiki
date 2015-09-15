@@ -18,7 +18,7 @@ In the case that we run out of allocation or we just want to test/save our alloc
 we can use the "scavenger" queue on which jobs can be pre-empted and are limited to 12 hours.
 
 to do this, add the following (or replace your normal queue designation) to your sbatch command:
- -p scavenger --qos=scavenger
+`-p scavenger --qos=scavenger`
 
 
 ### Compute nodes
