@@ -12,6 +12,15 @@ MARCC is separate from HHPC and all other clusters currently at JHU.  It is not 
 
 One can request a trial allocation here http://marcc.jhu.edu/request-access/marcc-allocation-request/.
 
+### Scavenger (read free) Usage
+
+In the case that we run out of allocation or we just want to test/save our allocation
+we can use the "scavenger" queue on which jobs can be pre-empted and are limited to 12 hours.
+
+to do this, add the following (or replace your normal queue designation) to your sbatch command:
+ -p scavenger --qos=scavenger
+
+
 ### Compute nodes
 
 > A standard compute node (C6320) consists of:
