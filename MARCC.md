@@ -20,6 +20,19 @@ we can use the "scavenger" queue on which jobs can be pre-empted and are limited
 to do this, add the following (or replace your normal queue designation) to your sbatch command:
 `-p scavenger --qos=scavenger`
 
+as of 9/18/2015 use of scavenger queue will still deduct from the PI's quota of core-hours, 
+but also we're allowed to "go negative", though it's not clear if thats just on scavenger or 
+all queues.
+
+### Limits
+
+Storage:
+
+> 5TBs per PI on /work
+> 512GBs per user on /scratch
+> <=7 days time limit on jobs on shared queue
+> unlimited time on default queue
+
 
 ### Compute nodes
 
