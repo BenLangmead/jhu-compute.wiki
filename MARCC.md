@@ -28,10 +28,10 @@ all queues.
 
 Storage:
 
-> 5TBs per PI on /work
-> 512GBs per user on /scratch
-> <=7 days time limit on jobs on shared queue
-> unlimited time on default queue
+* 5TBs per PI on /work
+* 512GBs per user on /scratch
+* <=7 days time limit on jobs on shared queue
+* unlimited time on default queue
 
 
 ### Compute nodes
