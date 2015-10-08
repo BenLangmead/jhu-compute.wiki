@@ -27,7 +27,11 @@ all queues.
 ### Limits
 
 * 10TBs per PI on `/scratch/groups`, e.g. we have `/scratch/groups/blangme2`
+    * This is for Lustre (distributed) scratch for large jobs
 * 512GBs per user on `/scratch/users`, e.g. I have `/scratch/users/blangme2@jhu.edu`
+    * This is for Lustre (distributed) scratch for small jobs
+* ??? on `/work-fs`, which is for large files that don't have to be intensive read or written
+    * It's ZFS
 * <=7 days time limit on jobs on shared queue
 * unlimited time on default queue
 * 12 hour time limit on scavenger queue
