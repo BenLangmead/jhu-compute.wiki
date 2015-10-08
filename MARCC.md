@@ -26,8 +26,8 @@ all queues.
 
 ### Limits
 
-* 5TBs per PI on /work
-* 512GBs per user on /scratch
+* 10TBs per PI on `/scratch/groups`, e.g. we have `/scratch/groups/blangme2`
+* 512GBs per user on `/scratch/users`, e.g. I have `/scratch/users/blangme2@jhu.edu`
 * <=7 days time limit on jobs on shared queue
 * unlimited time on default queue
 * 12 hour time limit on scavenger queue
