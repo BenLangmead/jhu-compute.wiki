@@ -8,6 +8,10 @@ The nature and purpose of MARCC:
 
 MARCC is separate from HHPC and all other clusters currently at JHU.  It is not replacing any of them.
 
+### To request an account
+
+https://www.marcc.jhu.edu/request-access/request-an-account/
+
 ### Trial allocation
 
 One can request a trial allocation here http://marcc.jhu.edu/request-access/marcc-allocation-request/.
