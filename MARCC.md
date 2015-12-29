@@ -103,6 +103,14 @@ ex:
 
 `squeue -l -u cwilks3@jhu.edu`
 
+To get statistics on completed/running jobs for a user:
+
+`sacct -u <username> --format=JobID,JobName,MaxRSS,Elapsed`
+
+ex :
+
+`sacct -u cwilks3@jhu.edu --format=JobID,JobName,MaxRSS,Elapsed`
+
 ### Moving data onto and off of MARCC
 
 James Taylor says basic `rsync` is really slow.
