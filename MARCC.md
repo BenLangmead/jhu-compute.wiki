@@ -111,6 +111,7 @@ ex :
 
 `sacct -u cwilks3@jhu.edu --format=JobID,JobName,MaxRSS,Elapsed`
 
+Refer to the manual at https://computing.llnl.gov/linux/slurm/man_index.html for more details on Slurm commands.
 ### Moving data onto and off of MARCC
 
 James Taylor says basic `rsync` is really slow.
