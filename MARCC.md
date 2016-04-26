@@ -88,11 +88,11 @@ http://slurm.schedmd.com/rosetta.pdf
 
 Basic interactive mode:
 
-`salloc -J interact -N min#nodes-max#nodes -n #cpus --time=DD-HH:MM:SS --mem=#g -p queuename srun --pty bash`
+`salloc -J interact -N min#nodes-max#nodes --ntasks-per-node=1 --cpus-per-task=#cpus --time=DD-HH:MM:SS --mem=#g -p queuename srun --pty bash`
 
 ex.:
 
-`salloc -J interact -N 1-1 -n 1 --time=1:00:00 --mem=4g -p debug srun --pty bash`
+`salloc -J interact -N 1-1 --ntasks-per-node=1 --cpus-per-task=1 --time=1:00:00 --mem=4g -p debug srun --pty bash`
 
 
 to check your running/queued jobs:
