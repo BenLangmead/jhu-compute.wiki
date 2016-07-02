@@ -1,9 +1,5 @@
-The Maryland Advanced Research Computing Center (MARCC) is a big new cluster being built to service both JHU and University of Maryland (UMD).  As of summer 2015, it's still not in "production" mode.
+The Maryland Advanced Research Computing Center (MARCC) is a facility in east Baltimore on the Bayview campus of JHU.  The Bluecrab, which is inside MARCC, is a big compute cluster that serves the schools of JHU as well as UMD.  "MARCC functions are to generate, store, backup, analyze or visualize large datasets for members of the Hopkins and University of Maryland at College Park communities, and to provide the necessary infrastructure to transfer and share data at high bandwidths (100GB/s), storage and powerful computing processing resources."
 
-The nature and purpose of MARCC:
-
-> MARCC functions are to generate, store, backup, analyze or visualize large datasets for members of the Hopkins and University of Maryland at College Park communities, and to provide the necessary infrastructure to transfer and share data at high bandwidths (100GB/s), storage and powerful computing processing resources.
->  
 > The computing platform comprises approximately 19,000 cores and 96 GPU's for accelerated computing, with combined peak performance of over 900 Teraflops. A Lustre parallel file system provides over 2 Petabytes  of disk storage, and 56 Gb/s Infiniband connectivity is used for all parallel applications messaging and I/O. A second ZFS file system with approximate 14 Petabytes capacity is available for storing and processing big data. MARCC is a shared system and will be initially used by 5 schools within Hopkins and UMCP.
 
 MARCC is separate from HHPC and all other clusters currently at JHU.  It is not replacing any of them.
@@ -12,9 +8,18 @@ MARCC is separate from HHPC and all other clusters currently at JHU.  It is not 
 
 https://www.marcc.jhu.edu/request-access/request-an-account/
 
-### Trial allocation
+### Limits
 
-One can request a trial allocation here http://marcc.jhu.edu/request-access/marcc-allocation-request/.
+* 512GBs per user on `/scratch/users`, e.g. I have `/scratch/users/blangme2@jhu.edu`
+    * Lustre (distributed) scratch for small jobs
+* 10 TBs per PI on `/scratch/groups`, e.g. we have `/scratch/groups/blangme2`
+    * Lustre (distributed) scratch for larger jobs
+    * Not backed up
+    * In theory, can be increased to 50 TB
+* 50 TB of ZFS storage on `/work-zfs`; for large files that are not frequently read/written
+* About 400 GB of local scratch in `/tmp` on each node, but it's shared among all node users
+* <=7 days time limit on jobs on shared queue, though as of 6/2016 they were considering shortening it to 4 days
+* 12 hour time limit on scavenger queue
 
 ### Scavenger (read free) Usage
 
@@ -27,19 +32,6 @@ to do this, add the following (or replace your normal queue designation) to your
 as of 9/18/2015 use of scavenger queue will still deduct from the PI's quota of core-hours, 
 but also we're allowed to "go negative", though it's not clear if thats just on scavenger or 
 all queues.
-
-### Limits
-
-* 10TBs per PI on `/scratch/groups`, e.g. we have `/scratch/groups/blangme2`
-    * This is for Lustre (distributed) scratch for large jobs
-* 512GBs per user on `/scratch/users`, e.g. I have `/scratch/users/blangme2@jhu.edu`
-    * This is for Lustre (distributed) scratch for small jobs
-* ??? on `/work-fs`, which is for large files that don't have to be intensive read or written
-    * It's ZFS
-* <=7 days time limit on jobs on shared queue
-* unlimited time on default queue
-* 12 hour time limit on scavenger queue
-
 
 ### Compute nodes
 
