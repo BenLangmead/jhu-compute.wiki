@@ -56,7 +56,7 @@ Screen/nohup/disown does not get around this.
 
 ### Dedicated nodes
 
-* [`langmead-bigmem`](MARCC langmead-bigmem)
+* [`langmead-bigmem`](MARCC bigmem)
 
 ### Login info
 
