@@ -54,12 +54,11 @@ via SLURM and you SSH into it in addition.
 
 Screen/nohup/disown does not get around this.
 
+### Dedicated nodes
+
+* [`langmead-bigmem`](MARCC langmead-bigmem)
+
 ### Login info
-
-Only works for Ben for the moment.
-
-> You can connect to MARCC at 
-> gateway2.marcc.jhu.edu
 
 > Your login should be your university ID @ university .edu
 > (where university id is your JHED ID or directory ID)
