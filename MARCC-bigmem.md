@@ -1,0 +1,1 @@
+We have a Langmead-Lab-dedicated node in the MARCC bluecrab cluster called `langmead-bigmem`.  You can log in from the MARCC head node.  (Not sure whether it's possible to log in directly.)
