@@ -14,4 +14,6 @@ More documentation:
 
 * [Running Jobs on the Stampede2 Compute Nodes](https://portal.tacc.utexas.edu/user-guides/stampede2#running)
 * [Stampede 2 production queues](https://portal.tacc.utexas.edu/user-guides/stampede2#table-stampede2queues)
+* [Stampede 2 shared file systems](https://portal.tacc.utexas.edu/user-guides/stampede2#overview-sharedfilesystems)
+    * `$HOME` (10GB), `$WORK` (1TB) or `$SCRATCH` (many PB)
 * [Stampede phase 1 KNL nodes](https://portal.tacc.utexas.edu/user-guides/stampede2#overview-phase1computenodes)
