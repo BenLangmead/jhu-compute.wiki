@@ -4,3 +4,8 @@ We have access to the [Stampede 2](https://www.tacc.utexas.edu/systems/stampede2
 * Send me an email, that includes your username, requesting that I add you to the relevant projects
 
 When you want to access any XSEDE resource, including Stampede, you first have to log into `login.xsede.org`, the [XSEDE single sign-on hub](https://www.xsede.org/web/xup/single-sign-on-hub).  If you are just starting out with XSEDE resources, I recommend you read the information on the [single sign-on page](https://www.xsede.org/web/xup/single-sign-on-hub).
+
+So to log into Stampede 2, you take two steps:
+
+* `ssh -l <user>@login.xsede.org`
+* `gsissh -p 2222 <user>@stampede2.tacc.utexas.edu`
