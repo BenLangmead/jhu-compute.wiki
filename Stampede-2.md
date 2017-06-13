@@ -9,3 +9,9 @@ So to log into Stampede 2, you take two steps:
 
 * `ssh -l <user>@login.xsede.org`
 * `gsissh -p 2222 <user>@stampede2.tacc.utexas.edu`
+
+More documentation:
+
+* [Running Jobs on the Stampede2 Compute Nodes](https://portal.tacc.utexas.edu/user-guides/stampede2#running)
+* [Stampede 2 production queues](https://portal.tacc.utexas.edu/user-guides/stampede2#table-stampede2queues)
+* [Stampede phase 1 KNL nodes](https://portal.tacc.utexas.edu/user-guides/stampede2#overview-phase1computenodes)
