@@ -3,6 +3,8 @@ We have a Langmead-Lab-dedicated node in the MARCC bluecrab cluster called `lang
 Features:
 * 112 hyperthreaded Broadwell cores
 * 1TB RAM
-* 66 TB of local disk mounted at `/storage`
+* 66 TB of disk-array storage mounted at `/storage`
 * Lustre group scratch and user scratch partitions mounted
 * User home directories mounted
+
+Note that the disk array mounted at `/storage` on `langmead-bigmem` is also mounted on the MARCC bluecrab machines (including the login node and the data transfer node) at `/net/langmead-bigmem.ib.cluster/storage/`.  Because it's mounted on the data transfer node, that means you can use Globus (`marcc#dtn` endpoint) to transfer files directly to or from the disk array.
