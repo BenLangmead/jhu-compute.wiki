@@ -7,4 +7,4 @@ Features:
 * Lustre group scratch and user scratch partitions mounted
 * User home directories mounted
 
-Note that the disk array mounted at `/storage` on `langmead-bigmem` is also mounted on the MARCC bluecrab machines (including the login node and the data transfer node) at `/net/langmead-bigmem.ib.cluster/storage/`.  Because it's mounted on the data transfer node, that means you can use Globus (`marcc#dtn` endpoint) to transfer files directly to or from the disk array.
+Note that the disk array mounted at `/storage` on `langmead-bigmem` is also mounted on the MARCC bluecrab machines (including the login node and the data transfer node) at `/net/langmead-bigmem.ib.cluster/storage/`.  Because it's mounted on the data transfer node, that means you can use [Globus] (`marcc#dtn` endpoint) to transfer files directly to or from the disk array.
