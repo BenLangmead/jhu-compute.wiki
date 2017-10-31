@@ -21,6 +21,17 @@ https://www.marcc.jhu.edu/request-access/request-an-account/
 * <=7 days time limit on jobs on shared queue, though as of 6/2016 they were considering shortening it to 4 days
 * 12 hour time limit on scavenger queue
 
+### Partitions and Constraints
+There are a number of potentially useful partition/queues defined in MARCC, a few of which are:
+
+* lrgmem (up to 1TB memory)
+* parallel
+* shared
+
+Also, MARCC, as of 10/31/2017, added the notion of constraints to allow for choices of architecture, e.g. Intel Broadwell vs. Intel Haswell as well as GPUs, within a partition:
+
+https://www.marcc.jhu.edu/gpu-driver-updates-completed-for-cuda-9-updated-partitions/
+
 ### Scavenger (read free) Usage
 
 In the case that we run out of allocation or we just want to test/save our allocation
