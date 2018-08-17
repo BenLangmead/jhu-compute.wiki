@@ -32,6 +32,10 @@ Also, MARCC, as of 10/31/2017, added the notion of constraints to allow for choi
 
 https://www.marcc.jhu.edu/gpu-driver-updates-completed-for-cuda-9-updated-partitions/
 
+### Storage
+
+The Lustre and ZFS partitions are discussed above.  Besides these, we also have a lab-specific 66-TB disk array accessible from all MARCC machines at `/net/langmead-bigmem.ib.cluster/storage`.
+
 ### Scavenger (read free) Usage
 
 In the case that we run out of allocation or we just want to test/save our allocation
