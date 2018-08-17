@@ -10,16 +10,18 @@ https://www.marcc.jhu.edu/request-access/request-an-account/
 
 ### Limits
 
+See also: [MARCC running jobs](https://www.marcc.jhu.edu/getting-started/running-jobs/)
+
 * 512GBs per user on `/scratch/users`, e.g. I have `/scratch/users/blangme2@jhu.edu`
     * Lustre (distributed) scratch for small jobs
-* 10 TBs per PI on `/scratch/groups`, e.g. we have `/scratch/groups/blangme2`
+* 13 TBs per PI on `/scratch/groups`, e.g. we have `/scratch/groups/blangme2`
     * Lustre (distributed) scratch for larger jobs
     * Not backed up
     * In theory, can be increased to 50 TB
 * 50 TB of ZFS storage on `/work-zfs`; for large files that are not frequently read/written
+    * 50 TB is theoretical limit, but the filesystem is journaled and the journals can take a large chunk (up to 10TB) of this
 * About 400 GB of local scratch in `/tmp` on each node, but it's shared among all node users
-* <=7 days time limit on jobs on shared queue, though as of 6/2016 they were considering shortening it to 4 days
-* 12 hour time limit on scavenger queue
+* 2-to-3-day time limit on most queues (`shared`, `parallel`, `lrgmem`); shorter on others (`scavenger`, `gpup100`)
 
 ### Partitions and Constraints
 There are a number of potentially useful partition/queues defined in MARCC, a few of which are:
