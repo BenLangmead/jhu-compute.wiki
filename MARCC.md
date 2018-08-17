@@ -12,9 +12,7 @@ https://www.marcc.jhu.edu/request-access/request-an-account/
 
 See also: [MARCC running jobs](https://www.marcc.jhu.edu/getting-started/running-jobs/)
 
-* 512GBs per user on `/scratch/users`, e.g. I have `/scratch/users/blangme2@jhu.edu`
-    * Lustre (distributed) scratch for small jobs
-* 13 TBs per PI on `/scratch/groups`, e.g. we have `/scratch/groups/blangme2`
+* 13 TBs under `/scratch/groups/blangme2` and `/scratch/users/*` combined
     * Lustre (distributed) scratch for larger jobs
     * Not backed up
     * In theory, can be increased to 50 TB
