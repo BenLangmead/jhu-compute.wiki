@@ -34,7 +34,7 @@ https://www.marcc.jhu.edu/gpu-driver-updates-completed-for-cuda-9-updated-partit
 
 ### Storage
 
-The Lustre and ZFS partitions are discussed above.  Besides these, we also have a lab-specific 66-TB disk array accessible from all MARCC machines at `/net/langmead-bigmem.ib.cluster/storage`.
+The Lustre and ZFS partitions are discussed above.  Besides these, we also have a lab-specific 66-TB disk array accessible from all MARCC machines at `/net/langmead-bigmem-ib.bluecrab.cluster/storage`.
 
 ### Scavenger (read free) Usage
 
