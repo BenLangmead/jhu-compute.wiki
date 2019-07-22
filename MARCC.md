@@ -25,8 +25,14 @@ See also: [MARCC running jobs](https://www.marcc.jhu.edu/getting-started/running
 There are a number of potentially useful partition/queues defined in MARCC, a few of which are:
 
 * lrgmem (up to 1TB memory)
-* parallel
+* parallel (can ask for exclusive access)
 * shared
+* express (limited to <=4 cores, <=14GBs mem, <=12hrs)
+* skylake (these are hit/miss, but are the newer architecture as the name implies)
+
+The express queue is for small, short jobs, but uses the newer skylake architecture and tends to be idle.
+
+The skylake queue itself is made up of a number of skylake architecture nodes, but a number of which don't have network access (compute0685,compute0686,compute0688,compute0689,compute0694,compute0704) while compute0702 appears to have limited memory problems.  These also tend to be idle.  Their max mem is ~88GBs (as a setting).
 
 Also, MARCC, as of 10/31/2017, added the notion of constraints to allow for choices of architecture, e.g. Intel Broadwell vs. Intel Haswell as well as GPUs, within a partition:
 
