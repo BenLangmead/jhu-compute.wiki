@@ -27,7 +27,7 @@ it essentially wraps the call to `fastq-dump` and starts up multiple processes p
 
 generic `parallel-fastq-dump` command line:
 
-`parallel-fastq-dump --sra-id /path/to/downloaded_cSRA_files --threads <num_fastq_dump_processes> --tmpdir /path/to/temporary_working_dir -L info --split-3 --skip-technical --outdir ./ --gzip` 
+```parallel-fastq-dump --sra-id /path/to/downloaded_cSRA_files --threads <num_fastq_dump_processes> --tmpdir /path/to/temporary_working_dir -L info --split-3 --skip-technical --outdir ./ --gzip```
 
 working example:
 
