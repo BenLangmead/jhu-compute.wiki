@@ -20,7 +20,22 @@ You will then use `vdb-config -i` to update your SRA-tools configuration (yes yo
 You may be able to directly edit the `~/.ncbi/user-settings.mkfg` file if you've already configured SRA-tools, despite the warning not to do this.
 
 # Determining the correct project filesystem path to download to
-Second, you need to be very careful about the filesystem path you download/convert the protected data to/in using `prefetch` and `fastq-dump`.  
+Second, you need to be careful about the filesystem path you download/convert the protected data to/in using `prefetch` and `fastq-dump`.  
 
-The second requirement does not appear to be directly documented anywhere from the NCBI folks themselves but has been mentioned on filed issues.
+This is referenced in this issue:
+https://github.com/ncbi/sra-tools/issues/9
+
+and appears very briefly in the dbGap-specific section of the SRA-tools official wiki (near the end):
+https://github.com/ncbi/sra-tools/wiki/HowTo:-Access-SRA-Data
+
+The best approach is to initially configure SRA-tools to use the actual path you want to download the dbGaP data to; e.g. probably a filesystem which is 1) large and 2) performant for concurrent read/writes (such as a Lustre-based FS).
+
+However, you may want to use a symlink.  
+This strategy does work, but depends on the underlying layout of the two filesystems being linked.
+
+
+
+
+
+
 
