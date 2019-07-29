@@ -2,8 +2,8 @@ This page documents the specific issues with downloading dbGaP (protected) data 
 
 This does NOT cover TCGA/CCLE/TARGET data from the GDC.  That is an entirely separate process.
 
-For the general approach to downloading data from SRA, please see the Download data from SRA page first:
-https://github.com/BenLangmead/jhu-compute/wiki/Download-from-SRA
+For the general approach to downloading data from SRA, please see the [Download data from SRA](https://github.com/BenLangmead/jhu-compute/wiki/Download-from-SRA) page first:
+
 
 While the download/convert mechanisms are the same for public and protected data (as documented in the page referenced above), the additional nuances of protected data can potentially add significant trouble to the process.
 
