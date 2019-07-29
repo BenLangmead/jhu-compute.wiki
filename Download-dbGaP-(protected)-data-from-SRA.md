@@ -31,6 +31,7 @@ https://github.com/ncbi/sra-tools/wiki/HowTo:-Access-SRA-Data
 The best approach is to initially configure SRA-tools to use the actual path you want to download the dbGaP data to; e.g. probably a filesystem which is 1) large and 2) performant for concurrent read/writes (such as a Lustre-based FS).
 
 However, you may want to use a symlink.  
+## Symlinks
 This strategy does work, but depends on the underlying layout of the two filesystems being linked.
 
 This becomes slightly trickier when run within a container (Docker/Singularity).
