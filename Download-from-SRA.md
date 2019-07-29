@@ -31,6 +31,8 @@ generic `parallel-fastq-dump` command line:
 parallel-fastq-dump --sra-id /path/to/downloaded_cSRA_files --threads <num_fastq_dump_processes> --tmpdir /path/to/temporary_working_dir -L info --split-3 --skip-technical --outdir ./ --gzip
 ```
 
+NOTE: the argument to `--tmpdir` needs to exist before running the command.
+
 working example:
 ```
 parallel-fastq-dump --sra-id ./ERR204946.sra --threads 4 --tmpdir ./tmp -L info --split-3 --skip-technical --outdir ./ --gzip 
