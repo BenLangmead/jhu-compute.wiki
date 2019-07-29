@@ -3,7 +3,8 @@ On occasion we may want to download FASTQs from ENA rather than SRA.
 This would mainly be because ENA supports 1) direct compressed FASTQ download 2) from an FTP.
 These features obviate the need of using SRA-tools to 1) download and 2) convert to FASTQ.
 
-ENA also support Globus:
+ENA also supports Globus:
+
 https://www.ebi.ac.uk/about/news/service-news/read-data-through-globus-gridftp
 
 However, *not all* SRA runs are available from ENA!
