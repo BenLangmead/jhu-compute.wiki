@@ -11,6 +11,7 @@ However, *not all* SRA runs are available from ENA!
 Quick example of a direct FASTQ sequence run download link via HTTP/FTP for a 6-digit run:
 
 ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR204/ERR204946/ERR204946_1.fastq.gz
+
 ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR204/ERR204946/ERR204946_2.fastq.gz
 
 Single end, 7-digit run:
