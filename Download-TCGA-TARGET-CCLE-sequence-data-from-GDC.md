@@ -2,13 +2,13 @@ The protected cancer projects TCGA & TARGET and the publicly accessible cancer c
 
 NOTE: There is an updated version of the CCLE sequence data done by Broad (who also did the original, 2012 version) available from the SRA with more samples.
 
-
-
 They can be accessed via the "legacy" portal:
 
 https://portal.gdc.cancer.gov/legacy-archive/search/f
 
 # GDC Access Key
+NOTE: for CCLE files only, you DO NOT NEED a token file, they are publicly accessible, no special access required.
+
 Similar to SRA (but entirely distinct) the GDC issues an access key/token.
 
 HOWEVER, GDC's access keys expire in a month from the time they're issued/downloaded (SRA's do not expire for several months=>a few years).
@@ -25,6 +25,10 @@ This key file will be needed as a command line argument to the GDC transfer tool
 
 # GDC File Transfer
 
+You'll need the GDC-specific file transfer tool:
+
+`conda install -c bioconda gdc-client`
+
 Legacy projects in the GDC use UUIDs (verion 4) to uniquely identify sequence read files (and BAMs).
 
 e.g. `3d94efb8-94d4-4fde-97d8-18a159279996`
@@ -35,5 +39,4 @@ general example:
 ```
 gdc-client download /path/to/GDC_TOKEN_FILE -n <threads> -d /path/to/download/dir <GDC_FILE_UUID>`
 ```
-
-NOTE: for CCLE files only, you DO NOT NEED a token file, they are publicly accessible, no special access required.
+As noted above, you don't need a token file for CCLE data.
