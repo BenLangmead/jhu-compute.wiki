@@ -58,9 +58,4 @@ The above will work in either a one-off way or for a pipeline.
 However, additional consideration should be taken in the case of a pipeline processing many run accessions in a batch.
 
 * To save temporary working space, configure SRA-tools to NOT "Enable Local File Caching (2)"
-* If running downloads from within in a container (Docker/Singularity) you *must* modify the SRA-tools configuration paths for downloading files to work within the container context
-
-The way to do the 2nd point is to create the path referenced in the `vdb-config` to be a symlink to a path *within* the container where the data will be saved.  The path will be marked as broken by the filesystem *outside* of the contained, but as long as it's valid within the container this is fine.  This path can separately be mapped via the container to a real filesystem path elsewhere.  
-
-
-
+* If running downloads from within in a container (Docker/Singularity) you *may* need to modify the SRA-tools configuration paths for downloading files to work within the container context
