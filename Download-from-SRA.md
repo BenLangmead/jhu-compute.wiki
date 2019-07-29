@@ -51,3 +51,12 @@ parallel-fastq-dump --sra-id ./ERR204946.sra --threads 4 --tmpdir ./tmp -L info 
 ```
 
 If for some reason `parallel-fastq-dump` isn't available, you can fall back to using good old `fastq-dump` it'll just be slower (and the options may be a little different).
+
+# Pipeline specific information
+The above will work in either a one-off way or for a pipeline.
+
+However, additional consideration should be taken in the case of a pipeline processing many run accessions in a batch.
+
+* To save temporary working space, configure SRA-tools to NOT "Enable Local File Caching (2)"
+* If running downloads from within in a container (Docker/Singularity) you *must* modify the SRA-tools configuration paths for downloading files to work within the container context
+
