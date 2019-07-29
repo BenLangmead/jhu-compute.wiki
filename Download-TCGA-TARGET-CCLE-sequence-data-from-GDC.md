@@ -32,4 +32,8 @@ e.g. `3d94efb8-94d4-4fde-97d8-18a159279996`
 This file UUID will be used to reference the specific sequence read file you want to download in the GDC transfer tool.
 
 general example:
-`gdc-client download /path/to/GDC_TOKEN_FILE -n <threads> -d /path/to/download/dir <GDC_FILE_UUID>`
+```
+gdc-client download /path/to/GDC_TOKEN_FILE -n <threads> -d /path/to/download/dir <GDC_FILE_UUID>`
+```
+
+NOTE: for CCLE files only, you DO NOT NEED a token file, they are publicly accessible, no special access required.
