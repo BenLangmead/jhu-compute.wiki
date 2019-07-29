@@ -15,6 +15,8 @@ The key filename will look something like:
 
 where the `8716` denotes the project ID and it'll have what is essentially a password string (mine has 16 characters) within it.
 
+MAKE SURE YOU `chmod` THE FILE PERMISSIONS TO BE READ/WRITABLE ONLY BY YOU!
+
 You will then use `vdb-config -i` to update your SRA-tools configuration (yes you'll need to install that ahead of time).
 
 You may be able to directly edit the `~/.ncbi/user-settings.mkfg` file if you've already configured SRA-tools, despite the warning not to do this.
