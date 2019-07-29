@@ -4,7 +4,7 @@ They can be accessed via the "legacy" portal:
 
 https://portal.gdc.cancer.gov/legacy-archive/search/f
 
-NOTE: There is an updated version of the CCLE sequence data done by Broad (who also did the original, 2012 version) available from the SRA with more samples (total of 1019 in SRA vs. 935 in GDC).
+NOTE: There is an updated version of the CCLE sequence data done by Broad (who also did the original, 2012 version) available from the SRA with more samples (total of 1019 in SRA vs. 935 in GDC).  THis newer version was uploaded to SRA 03/2019:
 
 https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP186687
 
