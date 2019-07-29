@@ -2,6 +2,7 @@ Downloading from SRA is a common task for us.
 It's also not completely straightforward.
 
 While many of the sequence run accessions *may* be found on the European mirror of SRA (ENA), not all will be there.
+See https://github.com/BenLangmead/jhu-compute/wiki/Download-FASTQs-from-ENA
 
 First, it's helpful to know there's some fairly up-to-date info from the SRA folks themselves:
 https://github.com/ncbi/sra-tools/wiki
