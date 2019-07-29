@@ -52,7 +52,7 @@ which in turn is symlinked to:
 
 which only resolves inside a properly configured container.
 
-In the Monorail (recount-pump portion) pipeline, the `creds/cluster.ini` for this example GTEx run on MARCC looks like (`<prefix>` used to obscure full path for security reasons):
+In the Monorail (recount-pump portion) pipeline, the `creds/cluster.ini` for this example GTEx run on MARCC looks like:
 ```
 ...
 temp_base=<prefix>/storage/cwilks/recount-pump/recount/dbGaP-8716
@@ -64,5 +64,6 @@ input_mount=/container-mounts/recount/input
 output_mount=/container-mounts/recount/output
 ...
 ```
+(`<prefix>` used to obscure full path for security reasons)
 
 
