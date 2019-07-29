@@ -22,8 +22,8 @@ working example:
 
 If you do want to use Aspera for speed (and you know it'll work on your particular accession), just swap the `http` in the `-t` option with `fasp`.
 
-`parallel-fastq-dump` allows the use of multiple CPU cores;
-it essentially wraps the call to `fastq-dump` and starts up multiple processes passing on the `fastq-dump` specific options.  We have found this to consistently work with certain options (e.g. `--split-3`?) better than `fasterq-dump`.
+By leveraging the `-N` and `-X` (range of spots) options of `fastq-dump`, `parallel-fastq-dump` can run multiple `fastq-dump`s in parallel on the same downloaded cSRA file.
+We have found this to consistently work with certain `fastq-dump` options better than `fasterq-dump`.
 
 generic `parallel-fastq-dump` command line:
 
