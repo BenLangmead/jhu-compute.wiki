@@ -38,9 +38,13 @@ https://github.com/ncbi/sra-tools/wiki/HowTo:-Access-SRA-Data
 
 The best approach is to initially configure SRA-tools to use the actual path you want to download the dbGaP data to; e.g. probably a filesystem which is 1) large and 2) performant for concurrent read/writes (such as a Lustre-based FS).
 
+* The directory referenced in the SRA-tool configuration (e.g. via `vdb-config -i`) needs to be the parent of *all* download directories/files for the specific dbGaP project
+* The directory cannot be NFS mounted
+* The directory referenced needs to have `dbGaP-<projID>` as a parent directory somewhere in the absolute path
+
 However, you may want to use a symlink.  
 ## Symlinks
-This strategy does work, but depends on the underlying layout of the two filesystems being linked.
+This does work, and the symlinked path (the actual target path) does NOT need to have the `dbGaP-<projID>` as part of it's path.  However, the non-NFS FS requirement still applies and it still needs to be the root of all downloads/conversions.
 
 This becomes slightly trickier when run within a container (Docker/Singularity).
 
