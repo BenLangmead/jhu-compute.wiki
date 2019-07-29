@@ -10,6 +10,8 @@ While the download/convert mechanisms are the same for public and protected data
 # Setting up your dbGaP project secure key
 First, you need to "import" the correct key for SRA-tools to use via `vdb-tools` in the compute environment where you're doing the downloading.  This is a *per-project* key.  So you'll have a different key for GTEx than for some other dbGaP project.
 
+This project key should be downloadable from dbGaP after 1) logging in using your eRA/other dbGaP username/password and 2) gaining access to a specific dbGaP protected project (e.g. GTEx). 
+
 The key filename will look something like:
 `dbGaP-8716.enc_key`
 
