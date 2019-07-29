@@ -33,7 +33,11 @@ The best approach is to initially configure SRA-tools to use the actual path you
 However, you may want to use a symlink.  
 This strategy does work, but depends on the underlying layout of the two filesystems being linked.
 
+This becomes slightly trickier when run within a container (Docker/Singularity).
 
+The way to do this in a container is to create the "root" path referenced in the `vdb-config` for the specific dbGaP project to be a symlink to a path *within* the container where the data will be saved.  
+
+The path will be marked as broken by the filesystem *outside* of the container, but as long as it's valid within the container this is fine.  This path can then separately be mapped via the container to a real filesystem path elsewhere.  
 
 
 
