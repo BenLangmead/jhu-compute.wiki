@@ -1,10 +1,12 @@
 The protected cancer projects TCGA & TARGET and the publicly accessible cancer cell line project (CCLE) sequence data (old, 2012 version) are all hosted on the Genomic Data Commons (GDC) maintained at U of Chicago.
 
-NOTE: There is an updated version of the CCLE sequence data done by Broad (who also did the original, 2012 version) available from the SRA with more samples.
-
 They can be accessed via the "legacy" portal:
 
 https://portal.gdc.cancer.gov/legacy-archive/search/f
+
+NOTE: There is an updated version of the CCLE sequence data done by Broad (who also did the original, 2012 version) available from the SRA with more samples (total of 1019 in SRA vs. 935 in GDC).
+
+https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP186687
 
 # GDC Access Key
 NOTE: for CCLE files only, you DO NOT NEED a token file, they are publicly accessible, no special access required.
