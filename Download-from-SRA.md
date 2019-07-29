@@ -1,10 +1,17 @@
 Downloading from SRA is a common task for us.
 It's also not completely straightforward.
 
+While many of the sequence run accessions *may* be found on the European mirror of SRA (ENA), not all will be there.
+
 First, it's helpful to know there's some fairly up-to-date info from the SRA folks themselves:
 https://github.com/ncbi/sra-tools/wiki
 
-Those pages appear to be updated from time to time.
+Second, you will need to install a version (preferably the latest) of SRA-tools
+to download from SRA.
+
+conda's probably easiest:
+
+`conda install -c bioconda sra-tools`
 
 As of 2019-07-29 the most consistently stable approach to downloading
 from SRA (public data) is to use the following strategy:
@@ -23,7 +30,10 @@ working example:
 If you do want to use Aspera for speed (and you know it'll work on your particular accession), just swap the `http` in the `-t` option with `fasp`.
 
 By leveraging the `-N` and `-X` (range of spots) options of `fastq-dump`, `parallel-fastq-dump` can run multiple `fastq-dump`s in parallel on the same downloaded cSRA file.
-We have found this to consistently work with certain `fastq-dump` options better than `fasterq-dump`.
+
+https://github.com/rvalieris/parallel-fastq-dump
+
+We have found `parallel-fastq-dump` to consistently work with certain `fastq-dump` options better than `fasterq-dump`.
 
 generic `parallel-fastq-dump` command line:
 
