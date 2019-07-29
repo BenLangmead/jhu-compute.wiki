@@ -19,6 +19,7 @@ from SRA (public data) is to use the following strategy:
 * prefetch HTTPS to download cSRA formatted files
 * parallel-fastq-dump to convert from cSRA to actual FASTQ
 
+# Downloading a sequence run
 generic `prefetch` command line:
 
 `prefetch --max-size 200G -L info -t http -O <outputdir> <RUN_ACCESSION>`
@@ -29,6 +30,7 @@ working example:
 
 If you do want to use Aspera for speed (and you know it'll work on your particular accession), just swap the `http` in the `-t` option with `fasp`.
 
+# Converting a downloaded cSRA file to FASTQ file(s)
 By leveraging the `-N` and `-X` (range of spots) options of `fastq-dump`, `parallel-fastq-dump` can run multiple `fastq-dump`s in parallel on the same downloaded cSRA file.
 
 https://github.com/rvalieris/parallel-fastq-dump
