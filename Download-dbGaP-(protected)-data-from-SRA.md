@@ -44,12 +44,25 @@ The path will be marked as broken by the filesystem *outside* of the container, 
 
 While it may not be strictly necessary, it's probably best to keep the `dbGaP-<projID>` as part of the directory path which is referenced in the `vdb-config` configuration.
 
-An example of this on MARCC for GTEx is:
-`/home-1/cwilks3@jhu.edu/ncbi/dbGaP-8716`
+An example of this on MARCC for GTEx is (where `$HOME` is my MARCC home directory):
+`$HOME/ncbi/dbGaP-8716`
 
 which in turn is symlinked to:
 `/home/recount-pump/dbGaP-8716`
 
 which only resolves inside a properly configured container.
+
+In the Monorail (recount-pump portion) pipeline, the `creds/cluster.ini` for this example GTEx run on MARCC looks like (`<prefix>` used to obscure full path for security reasons):
+```
+...
+temp_base=<prefix>/storage/cwilks/recount-pump/recount/dbGaP-8716
+input_base=<prefix>/storage/cwilks/recount-pump/recount/input
+output_base=<prefix>/storage/cwilks/recount-pump/recount/output
+ref_mount=/container-mounts/recount/ref
+temp_mount=/container-mounts/recount/dbGaP-8716
+input_mount=/container-mounts/recount/input
+output_mount=/container-mounts/recount/output
+...
+```
 
 
