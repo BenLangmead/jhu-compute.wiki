@@ -2,7 +2,7 @@ Downloading from SRA is a common task for us.
 It's also not completely straightforward.
 
 First, it's helpful to know there's some fairly up-to-date info from the SRA folks themselves:
-https://github.com/ncbi/ncbi-vdb/wiki
+https://github.com/ncbi/sra-tools/wiki
 
 Those pages appear to be updated from time to time.
 
