@@ -24,6 +24,12 @@ You may be able to directly edit the `~/.ncbi/user-settings.mkfg` file if you've
 # Determining the correct project filesystem path to download to
 Second, you need to be careful about the filesystem path you download/convert the protected data to/in using `prefetch` and `fastq-dump`.  
 
+If you're not, you *will* receive errors of the type:
+```
+prefetch.2.9.1 err: query unauthorized while resolving query within virtual file system module - failed to resolve accession 'SRR1417070' - Access denied - please request permission to access phs000424/GRU in dbGaP ( 403 )
+```
+(substituting the version of prefetch/run_accession/study_accession you're using)
+
 This is referenced in this issue:
 https://github.com/ncbi/sra-tools/issues/9
 
