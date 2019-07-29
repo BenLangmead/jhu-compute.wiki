@@ -42,12 +42,14 @@ The way to do this in a container is to create the "root" path referenced in the
 
 The path will be marked as broken by the filesystem *outside* of the container, but as long as it's valid within the container this is fine.  This path can then separately be mapped via the container to a real filesystem path elsewhere.  
 
-While it may not be strictly necessary, it's probably best to keep the `dbGaP-<projID>` as part of the directory path which is referenced in the `vdb-config` configuration.
+While it may not be strictly necessary, it's best to keep the `dbGaP-<projID>` as part of the directory path which is referenced in the `vdb-config` configuration.
 
 An example of this on MARCC for GTEx is (where `$HOME` is my MARCC home directory):
+
 `$HOME/ncbi/dbGaP-8716`
 
 which in turn is symlinked to:
+
 `/home/recount-pump/dbGaP-8716`
 
 which only resolves inside a properly configured container.
