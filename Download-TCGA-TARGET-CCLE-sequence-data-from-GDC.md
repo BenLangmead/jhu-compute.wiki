@@ -37,6 +37,17 @@ This file UUID will be used to reference the specific sequence read file you wan
 
 general example:
 ```
-gdc-client download /path/to/GDC_TOKEN_FILE -n <threads> -d /path/to/download/dir <GDC_FILE_UUID>`
+gdc-client download /path/to/GDC_TOKEN_FILE -n <threads> -d /path/to/download/dir --retry-amount 3 --wait-time 3 <GDC_FILE_UUID> 
 ```
 As noted above, you don't need a token file for CCLE data.
+
+The command above includes a retry parameter and a wait-time parameter which control 1) how many retries to attempt and 2) the amount of time (sec.) to wait between retries.
+
+There are times where  the `gdc-client` appeared to stall, these may be due to filesystem issues or it may be the client itself.  Using the `timeout` command from `bash` in front of a `gdc-client` command may help get around this in the context of a pipeline where you want to quickly fail individual files which can't download or are too slow.
+
+
+
+
+
+
+* 
