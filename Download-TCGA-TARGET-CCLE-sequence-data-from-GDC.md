@@ -1,0 +1,24 @@
+The protected cancer projects TCGA & TARGET and the publicly accessible cancer cell line project (CCLE) sequence data (old, 2012 version) are all hosted on the Genomic Data Commons (GDC) maintained at U of Chicago.
+
+NOTE: There is an updated version of the CCLE sequence data done by Broad (who also did the original, 2012 version) available from the SRA with more samples.
+
+
+
+They can be accessed via the "legacy" portal:
+
+https://portal.gdc.cancer.gov/legacy-archive/search/f
+
+# GDC Access Key
+Similar to SRA (but entirely distinct) the GDC issues an access key/token.
+
+HOWEVER, GDC's access keys expire in a month from the time they're issued/downloaded (SRA's do not expire for several months=>a few years).
+
+To get the GDC access key you must have a current eRA username/password (for users internal to NIH it may be different). This should be the same as the username/password you use to login to dbGaP.
+
+Once you have this, you can navigate to the main GDC legacy portal page listed above and click on the "Login" link in the upper right hand corner of the page.
+
+This will pop-up a separate  window for the eRA login site, just enter your current eRA username/password on the left-hand pane and click the "Log in" blue button. This window will then close and the GDC legacy portal page will refresh but now should see your eRA/dbGaP username in the upper right hand corner in place of "Login".  Click your user name to see a drop down where you can "Download Token" as a file to your local machine.
+
+KEEP THIS FILE SECURE! `chmod` it so only you have READ/WRITABLE permissions on it!
+
+
