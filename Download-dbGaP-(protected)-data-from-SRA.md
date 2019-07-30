@@ -24,10 +24,12 @@ where the `8716` denotes the project ID and it'll have what is essentially a pas
 MAKE SURE YOU `chmod` THE FILE PERMISSIONS TO BE READ/WRITABLE ONLY BY YOU!
 
 This is the key file to import into SRA Tools.
+You should use `vdb-config -i` to 1) import the key file and 2) update the path of the destination where you plan to at least initially download the SRA files.
+  
+Once imported, it will create a new file in the config directory, e.g.:
+ `$HOME/.ncbi/dbGap-8716.enc_key`
 
-You will then use `vdb-config -i` to update your SRA-tools configuration (yes you'll need to install that ahead of time).
-
-You can also directly edit the `~/.ncbi/user-settings.mkfg` file if you've already configured SRA-tools, despite the warning not to do this.
+Once you've run `vdb-config -i` initially, you can also directly edit the `~/.ncbi/user-settings.mkfg` to at least change paths, despite the warning not to do this.
 
 # Determining the correct project filesystem path to download to
 Second, you need to be careful about the filesystem path you download/convert the protected data to/in using `prefetch` and `fastq-dump`.  
