@@ -84,4 +84,9 @@ output_mount=/container-mounts/recount/output
 ```
 (`<prefix>` used to obscure full path for security reasons)
 
+# SRA/vdb-config Problems
+Listed here are a few problem you might encounter when trying to get dbGaP downloads to work via SRA tools (by error).
 
+## re-creating SRA tools config directory error
+
+in the process of resetting your SRA tools configuration, you might get an error about setting `config in $HOME`, this appears to be related to the directory permissions of the `$HOME/.ncbi` directory, best to remove it, then recreate it with default permissions.
