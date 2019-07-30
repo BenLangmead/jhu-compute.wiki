@@ -10,7 +10,11 @@ https://github.com/ncbi/sra-tools/wiki
 Second, you will need to install a version (preferably the latest) of SRA-tools
 to download from SRA.
 
-conda's probably easiest:
+If you're on a well maintained HPC system (e.g. TACC) there's probably a form of the `module` system running.
+
+`module spider sra` may result in a module you can `module load <sratool_module_name>`
+
+Otherwise conda's probably the easiest:
 
 `conda install -c bioconda sra-tools`
 
