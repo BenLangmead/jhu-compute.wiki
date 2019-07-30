@@ -1,6 +1,6 @@
 This page documents the specific issues with downloading dbGaP (protected) data from SRA.
 
-This does NOT cover TCGA/CCLE/TARGET data from the GDC.  That is an entirely separate process.
+This does NOT cover TCGA/CCLE/TARGET data from the GDC.  That is an entirely separate process covered (here)[https://github.com/BenLangmead/jhu-compute/wiki/Download-TCGA-TARGET-CCLE-sequence-data-from-GDC]
 
 For the general approach to downloading data from SRA, please see the [Download data from SRA](https://github.com/BenLangmead/jhu-compute/wiki/Download-from-SRA) page first:
 
@@ -46,7 +46,7 @@ The best approach is to initially configure SRA-tools to use the actual path you
 
 However, you may want to use a symlink.  
 ## Symlinks
-This does work, and the symlinked path (the actual target path) does NOT need to have the `dbGaP-<projID>` as part of it's path.  However, the non-NFS FS requirement still applies and it still needs to be the root of all downloads/conversions.
+This does work, and the symlinked path (the actual target path) does NOT need to have the `dbGaP-<projID>` as part of its path.  However, the non-NFS FS requirement still applies and it still needs to be the root of all downloads/conversions.
 
 This becomes slightly trickier when run within a container (Docker/Singularity).
 
