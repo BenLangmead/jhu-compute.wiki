@@ -45,4 +45,6 @@ As noted above, you don't need a token file for CCLE data.
 
 The command above includes a retry parameter and a wait-time parameter which control 1) how many retries to attempt and 2) the amount of time (sec.) to wait between retries.
 
+The `gdc-client` can also take a "manifest" file either downloaded from the shopping-cart-esque interface linked above or hand created, the main part of that file is a list of GDC file UUIDs that the client will download (serially?) if you want to download more than one at a time for a given session.
+
 There are times where  the `gdc-client` appeared to stall, these may be due to filesystem issues or it may be the client itself.  Using the `timeout` command from `bash` in front of a `gdc-client` command may help get around this in the context of a pipeline where you want to quickly fail individual files which can't download or are too slow.
