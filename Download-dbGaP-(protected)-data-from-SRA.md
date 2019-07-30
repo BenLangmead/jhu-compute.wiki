@@ -12,8 +12,8 @@ First, you need to "import" the correct key for SRA-tools to use via `vdb-tools`
 
 This project key should be downloadable from dbGaP after 1) logging in using your eRA/other dbGaP username/password and 2) gaining access to a specific dbGaP protected project (e.g. GTEx).  The exact flow is:
 
-* Click on the dbGaP "Project Browser" from the dbGaP main page
-* Under the "Authorized Access" tab you should see a list of projects your dbGaP user is authorized to download from
+* Click on the "dbGaP Data Browser" from the dbGaP main page
+* Click the "My Projects" sub-tab under the "Authorized Access" tab (this should be default), you should then see a list of projects your dbGaP user is authorized to download from
 * To the far right of the project you want to download from there should be a list of links, click the last one "get dbGaP repository key"
 
 The key filename will look something like:
