@@ -29,14 +29,14 @@ You should use `vdb-config -i` to 1) import the key file and 2) update the path 
 Once imported, it will create a new file in the config directory, e.g.:
  `$HOME/.ncbi/dbGap-8716.enc_key`
 
-Once you've run `vdb-config -i` initially, you can also directly edit the `~/.ncbi/user-settings.mkfg` to at least change paths, despite the warning not to do this.
+Once you've run `vdb-config -i` initially, you can also directly edit the `$HOME/.ncbi/user-settings.mkfg` to at least change paths, despite the warning not to do this.
 
 # Determining the correct project filesystem path to download to
 Second, you need to be careful about the filesystem path you download/convert the protected data to/in using `prefetch` and `fastq-dump`.  
 
 If you're not, you *will* receive errors of the type:
 ```
-prefetch.2.9.1 err: query unauthorized while resolving query within virtual file system module - failed to resolve accession 'SRR1417070' - Access denied - please request permission to access phs000424/GRU in dbGaP ( 403 )
+prefetch.2.9.1 err: query unauthorized while resolving query within virtual file system module - failed to resolve accession 'SRR1440541' - Access denied - please request permission to access phs000424/GRU in dbGaP ( 403 )
 ```
 (substituting the version of prefetch/run_accession/study_accession you're using)
 
