@@ -96,7 +96,7 @@ Listed here are a few problem you might encounter when trying to get dbGaP downl
 If you think you've done everything above correctly, but are still getting an `...Access denied - please request permission to access...` error, redownload and re-import your dbGaP key, it may be out of date/corrupted for some reason.
 To do this cleanly, it's best to completely remove your current SRA tools/vdb-config and start from scratch, then import the new key as if for the first time, otherwise, vdb-config may not update anything.
 
-## re-creating SRA tools config directory error
+## Re-creating SRA tools config directory error
 
 If in the process of resetting your SRA tools configuration (as in the problem above), you might get an error about setting `config in $HOME`, this appears to be related to the directory permissions of the `$HOME/.ncbi` directory, best to remove it, then recreate it with default permissions, then try `vdb-config -i` again.
 
