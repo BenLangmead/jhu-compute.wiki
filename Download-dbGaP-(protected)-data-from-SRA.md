@@ -27,7 +27,7 @@ This is the key file to import into SRA Tools.
 
 You will then use `vdb-config -i` to update your SRA-tools configuration (yes you'll need to install that ahead of time).
 
-You may be able to directly edit the `~/.ncbi/user-settings.mkfg` file if you've already configured SRA-tools, despite the warning not to do this.
+You can also directly edit the `~/.ncbi/user-settings.mkfg` file if you've already configured SRA-tools, despite the warning not to do this.
 
 # Determining the correct project filesystem path to download to
 Second, you need to be careful about the filesystem path you download/convert the protected data to/in using `prefetch` and `fastq-dump`.  
@@ -48,11 +48,13 @@ The best approach is to initially configure SRA-tools to use the actual path you
 
 * The directory referenced in the SRA-tool configuration (e.g. via `vdb-config -i`) needs to be the parent of *all* download directories/files for the specific dbGaP project
 * The directory cannot be NFS mounted
-* The directory referenced needs to have `dbGaP-<projID>` as a parent directory somewhere in the absolute path
 
-However, you may want to use a symlink.  
+Contrary to my previous understanding, the path in the configuration does NOT need to have the `dbGaP-<projID>` as part of its path.
+
+You may also want to use a symlink.
+
 ## Symlinks
-This does work, and the symlinked path (the actual target path) does NOT need to have the `dbGaP-<projID>` as part of its path.  However, the non-NFS FS requirement still applies and it still needs to be the root of all downloads/conversions.
+This does work, however, the non-NFS FS requirement still applies and it still needs to be the root of all downloads/conversions.
 
 This becomes slightly trickier when run within a container (Docker/Singularity).
 
@@ -87,6 +89,12 @@ output_mount=/container-mounts/recount/output
 # SRA/vdb-config Problems
 Listed here are a few problem you might encounter when trying to get dbGaP downloads to work via SRA tools (by error).
 
+## Ongoing access denied errors
+
+If you think you've done everything above correctly, but are still getting an `...Access denied - please request permission to access...` error, redownload and re-import your dbGaP key, it may be out of date/corrupted for some reason.
+To do this cleanly, it's best to completely remove your current SRA tools/vdb-config and start from scratch, then import the new key as if for the first time, otherwise, vdb-config may not update anything.
+
 ## re-creating SRA tools config directory error
 
-in the process of resetting your SRA tools configuration, you might get an error about setting `config in $HOME`, this appears to be related to the directory permissions of the `$HOME/.ncbi` directory, best to remove it, then recreate it with default permissions.
+If in the process of resetting your SRA tools configuration (as in the problem above), you might get an error about setting `config in $HOME`, this appears to be related to the directory permissions of the `$HOME/.ncbi` directory, best to remove it, then recreate it with default permissions, then try `vdb-config -i` again.
+
