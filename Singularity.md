@@ -37,6 +37,10 @@ I've noticed after a recent upgrade to `Centos 7` on JHPCE that it's become more
 
 Grid-engine appears to be limiting the memory in such a way that it causes Singularity to crash unless started with a very large amount (~100GBs to build a docker=>singularity image).  This didn't appear to be the case before the upgrade to Centos 7.
 
+It looks like this was probably a factor of 1) the image building needing a *lot* of memory and 2) JHPCE's 0 tolerance for attempting to use any more threads/memory than requested.
+
+The point being, if you're no *building* and image, just running one, the memory requirements appear to be a lot lower than for building one (60 GBs vs. 100 GBs).
+
 For now, either request large amounts of memory via `h_vmem=xG` where `x` is the total number of gigs in virtual memory you need or avoid starting jobs via grid engine.
 
 
