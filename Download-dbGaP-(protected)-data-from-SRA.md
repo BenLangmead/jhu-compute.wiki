@@ -93,6 +93,10 @@ Listed here are a few problem you might encounter when trying to get dbGaP downl
 
 ## Ongoing access denied errors
 
+First I've noticed on some systems (e.g. JHPCE) that unless you're running the `prefetch` command *under* the authorized download directory as your current working directory, the download will still result in an `access denied` error.  This is not true on MARCC even for the same version of SRA-toolkit.
+
+The fix then on these systems is to temporarily `cd` into the authorized download directory, run the `prefetch` command, then `cd` back to your original working directory (using `pushd <authorized_download_dir> ; prefetch ... ; popd` is a convenient way to do this).
+
 If you think you've done everything above correctly, but are still getting an `...Access denied - please request permission to access...` error, redownload and re-import your dbGaP key, it may be out of date/corrupted for some reason.
 To do this cleanly, it's best to completely remove your current SRA tools/vdb-config and start from scratch, then import the new key as if for the first time, otherwise, vdb-config may not update anything.
 
