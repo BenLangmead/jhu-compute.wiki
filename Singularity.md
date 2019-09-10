@@ -26,7 +26,7 @@ WARNING: Warning handling tar header: Write failed
 ```
 resulting in a non-trivially smaller `*.simg` file.
 
-Use ``bc-login02` to build docker/singularity images if you get this error.
+Use `bc-login02` to build docker/singularity images if you get this error.
 
 # Singularity and [S]GE
 
