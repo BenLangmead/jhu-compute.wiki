@@ -11,7 +11,7 @@ example:
 
 This will either generate a `.simg` file if on the older Singularity version MARCC runs (`2.6.0-dist`) or it will be a `.sif` file is using the newer Singularity version which JHPCE runs (`3.3.0-rc.1.72.g58018d3`).
 
-Turns out the older `.simg` files are forward compatible with the newer versions of Singularity---I'd guess the other way doesn't work but I haven't tried it.
+Newer versions of Singularity are backward compatible with the older `.simg` files---I'd guess the other way doesn't work but I haven't tried it.
 
 ## MARCC specific issues
 
