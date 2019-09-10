@@ -17,6 +17,9 @@ Turns out the older `.simg` files are forward compatible with the newer versions
 
 If you try to build/run singularity on the `langmead-bigmem*` nodes, it will fail.  It's not setup properly at this time 2019-09-10.
 
+Use the login nodes (primarily `bc-login02`) to build docker/singularity images that can then be run on the compute nodes.
+Or, request a compute node and build there.
+
 If you try to build an image from a docker repo on `bc-login03` after loading singularity you may see problems such as:
 
 ```
