@@ -39,8 +39,13 @@ Grid-engine appears to be limiting the memory in such a way that it causes Singu
 
 It looks like this was probably a factor of 1) the image building needing a *lot* of memory and 2) JHPCE's 0 tolerance for attempting to use any more threads/memory than requested.
 
-The point being, if you're no *building* and image, just running one, the memory requirements appear to be a lot lower than for building one (60 GBs vs. 100 GBs).
+The point being, if you're not *building* an image, just running one, the memory requirements appears to be a lot lower  (57 GBs vs. 100 GBs).
 
 For now, if you continue to see problems running singularity on an grid engine environment (e.g. JHPCE), try requesting larger amounts of memory via `-l h_vmem=xG` where `x` is the number of gigs in virtual memory multiplied by the number of threads you request via `-pe local N`, where N is the number of threads you need.
 
+An example `qrsh` which should work to run the `Monorail` pipeline image with 3 jobs on 8 threads each:
+
+`qrsh -pe local 30 -l h_vmem=2G,mem_free=1.9G,h_fsize=100G`
+
+This will schedule a node with >= 30 cores free and >=57 GBs of memory.
 
