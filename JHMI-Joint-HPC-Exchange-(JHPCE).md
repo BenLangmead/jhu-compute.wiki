@@ -35,6 +35,6 @@ An example SGE `qrsh` for an interactive session requesting specific resources:
 
 `qrsh -pe local 32 -l h_vmem=1.2G,mem_free=1G,h_fsize=100G`
 
-This requests 32 CPUs (cores/threads), a total ceiling of 1.2*32 = 38.4 GBs of virtual memory, a machine with at least 1G*32= 32 GBs of RES memory free, and says your job can write files up to 100GBs in size.
+This requests 32 CPUs (cores/threads), a total ceiling of `1.2*32 = 38.4 GBs` of virtual memory, a machine with at least `1G*32= 32 GBs` of RES memory free, and says your job can write files up to 100GBs in size.
 
 The `-pe local 32` and `-l h_vmem=1.2G` are the key constraints to which your job will be held.
