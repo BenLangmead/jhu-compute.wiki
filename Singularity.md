@@ -41,6 +41,6 @@ It looks like this was probably a factor of 1) the image building needing a *lot
 
 The point being, if you're no *building* and image, just running one, the memory requirements appear to be a lot lower than for building one (60 GBs vs. 100 GBs).
 
-For now, either request large amounts of memory via `h_vmem=xG` where `x` is the total number of gigs in virtual memory you need or avoid starting jobs via grid engine.
+For now, if you continue to see problems running singularity on an grid engine environment (e.g. JHPCE), try requesting larger amounts of memory via `-l h_vmem=xG` where `x` is the number of gigs in virtual memory multiplied by the number of threads you request via `-pe local N`, where N is the number of threads you need.
 
 
