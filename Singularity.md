@@ -13,6 +13,21 @@ This will either generate a `.simg` file if on the older Singularity version MAR
 
 Turns out the older `.simg` files are forward compatible with the newer versions of Singularity---I'd guess the other way doesn't work but I haven't tried it.
 
+## MARCC specific issues
+
+If you try to build/run singularity on the `langmead-bigmem*` nodes, it will fail.  It's not setup properly at this time 2019-09-10.
+
+If you try to build an image from a docker repo on `bc-login03` after loading singularity you may see problems such as:
+
+```
+Exploding layer: sha256:27b1fa8a1a104c45d87908cb490dbf1ecfb412869d5e8c203f3f8c44b71989a3.tar.gz
+ERROR  : tar extraction error: Write failed
+WARNING: Warning handling tar header: Write failed
+```
+resulting in a non-trivially smaller `*.simg` file.
+
+Use ``bc-login02` to build docker/singularity images if you get this error.
+
 # Singularity and [S]GE
 
 I've noticed after a recent upgrade to `Centos 7` on JHPCE that it's become more difficult to run Singularity containers under grid-engine (`qrsh`) sessions.  
