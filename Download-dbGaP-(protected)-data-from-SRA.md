@@ -1,6 +1,6 @@
 This page documents the specific issues with downloading dbGaP (protected) data from SRA.
 
-This does NOT cover TCGA/CCLE/TARGET data from the GDC.  That is an entirely separate process covered (here)[https://github.com/BenLangmead/jhu-compute/wiki/Download-TCGA-TARGET-CCLE-sequence-data-from-GDC]
+This does NOT cover TCGA/CCLE/TARGET data from the GDC.  That is an entirely separate process covered [here](https://github.com/BenLangmead/jhu-compute/wiki/Download-TCGA-TARGET-CCLE-sequence-data-from-GDC).
 
 For the general approach to downloading data from SRA, please see the [Download data from SRA](https://github.com/BenLangmead/jhu-compute/wiki/Download-from-SRA) page first:
 
@@ -72,7 +72,8 @@ which in turn is symlinked to:
 
 `/home/recount-pump/dbGaP-8716`
 
-which only resolves inside a properly configured container.
+which only resolves inside a properly configured *Singularity* container.
+This may not work with Docker due to home directories not being automatically mounted in Docker containers.
 
 In the Monorail (recount-pump portion) pipeline, the `creds/cluster.ini` for this example GTEx run on MARCC looks like:
 ```
