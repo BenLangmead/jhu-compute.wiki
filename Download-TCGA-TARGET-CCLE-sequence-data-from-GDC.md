@@ -1,10 +1,10 @@
-The protected cancer projects TCGA & TARGET and the publicly accessible cancer cell line project (CCLE) sequence data (old, 2012 version) are all hosted on the Genomic Data Commons (GDC) maintained at U of Chicago.
+The protected cancer projects TCGA & TARGET and the publicly accessible cancer cell line project (CCLE) sequence data (old, 2012 version) are all hosted on the Genomic Data Commons (GDC) maintained by the University of Chicago.
 
 They can be accessed via the "legacy" portal:
 
 https://portal.gdc.cancer.gov/legacy-archive/search/f
 
-NOTE: There is an updated version of the CCLE sequence data done by Broad (who also did the original, 2012 version) available from the SRA with more samples (total of 1019 in SRA vs. 935 in GDC).  THis newer version was uploaded to SRA 03/2019:
+NOTE: There is an updated version of the CCLE sequence data done by Broad (who also did the original, 2012 version) available from the SRA with more samples (total of 1019 in SRA vs. 935 in GDC).  This newer version was uploaded to SRA 03/2019:
 
 https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP186687
 
@@ -48,3 +48,14 @@ The command above includes a retry parameter and a wait-time parameter which con
 The `gdc-client` can also take a "manifest" file either downloaded from the shopping-cart-esque interface linked above or hand created, the main part of that file is a list of GDC file UUIDs that the client will download (serially?) if you want to download more than one at a time for a given session.
 
 There are times where  the `gdc-client` appeared to stall, these may be due to filesystem issues or it may be the client itself.  Using the `timeout` command from `bash` in front of a `gdc-client` command may help get around this in the context of a pipeline where you want to quickly fail individual files which can't download or are too slow.
+
+# Running with Monorail's Containers
+
+Monorail run its alignment workflow (the `pump`), including downloads in Docker/Singularity containers. 
+Therefore, the GDC_TOKEN_FILE must be accessible to the container when it's running the download.
+
+Every file UUID to be downloaded must reference the full path to the GDC_TOKEN_FILE *within the container*, e.g.:
+
+```/container-mounts/recount/ref/gdc_creds/gdc-user-token.2019-12-26T23_45_00-08_00.txt```
+
+This requires that the GDC_TOKEN_FILE is stored under the references directory on the host filesystem, which is already mounted into the container under `/container-mounts/recount/ref` (by default).
