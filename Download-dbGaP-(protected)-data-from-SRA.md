@@ -75,6 +75,8 @@ which in turn is symlinked to:
 which only resolves inside a properly configured *Singularity* container.
 This may not work with Docker due to home directories not being automatically mounted in Docker containers.
 
+For Docker, you may need to reconfigure SRA Tools via `vdb-config -i` (or directly editing the config file as above) to ensure that the key file path (e.g. `$HOME/.ncbi/dbGap-8716.enc_key`) and download data root directory (e.g. `<prefix>/storage/cwilks/recount-pump/recount/dbGaP-8716` below) are on a path visible to the Docker container.
+
 In the Monorail (recount-pump portion) pipeline, the `creds/cluster.ini` for this example GTEx run on MARCC looks like:
 ```
 ...
