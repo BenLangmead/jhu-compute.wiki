@@ -1,4 +1,6 @@
-We have a Langmead-Lab-dedicated node in the MARCC bluecrab cluster called `langmead-bigmem`.  You can log in from the MARCC head node.  (Not sure whether it's possible to log in directly.)
+We have two Langmead-Lab-dedicated nodes in the MARCC bluecrab cluster called `langmead-bigmem` and `langmead-bigmem02`.
+
+You can log in to `langmead-bigmem` from the MARCC head node.  (Not sure whether it's possible to log in directly.)
 
 Features:
 * 112 hyperthreaded Broadwell cores
